@@ -86,5 +86,26 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 10.0
+  },
+  {
+    "keyword": "getting cited by AI assistants",
+    "title": "How to Get Your Business Cited by AI Assistants: A Practical Guide",
+    "description": "Learn how AI assistants like ChatGPT and Perplexity choose what to cite, and the steps small businesses can take to earn those citations.",
+    "file": "how-to-get-your-business-cited-by-ai-assistants-a-practical-.html",
+    "date": "2026-12-05"
+  },
+  {
+    "keyword": "multi-model AI routing",
+    "title": "Multi-Model AI Routing: The Executive's Guide to Smarter AI Decisions",
+    "description": "A premium, practical guide to multi-model AI routing for US small business owners and marketers who want better AI results without overspending.",
+    "file": "multi-model-ai-routing-the-executive-s-guide-to-smarter-ai-d.html",
+    "date": "2026-12-05"
+  },
+  {
+    "keyword": "AI app building for small businesses",
+    "title": "The Small Business Owner's Guide to Building AI Apps (Without Writing a Single Line of Code)",
+    "description": "A practical guide for small business owners on building AI-powered apps—what to build, how to start, and mistakes to avoid.",
+    "file": "the-small-business-owner-s-guide-to-building-ai-apps-without.html",
+    "date": "2026-12-05"
   }
 ]
