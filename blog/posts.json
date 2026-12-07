@@ -1,5 +1,12 @@
 [
   {
+    "keyword": "human-centered AI in healthcare",
+    "title": "Human-Centered AI in Healthcare: Put AI Behind the Scenes",
+    "description": "A practical guide to human-centered AI in healthcare: where AI belongs, how to give nurses and doctors time back, guardrails, and how to measure success.",
+    "file": "human-centered-ai-in-healthcare.html",
+    "date": "2026-12-07"
+  },
+  {
     "keyword": "automated lead research workflow",
     "title": "Automated Lead Research Workflow With AI Agents (2026 Guide)",
     "description": "A step-by-step, tool-agnostic guide to building an automated lead research workflow with AI agents: ICP tests, dedupe, fit scoring, enrichment, verification and CRM sync.",
