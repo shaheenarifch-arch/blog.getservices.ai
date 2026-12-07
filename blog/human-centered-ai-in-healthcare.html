@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Human-Centered AI in Healthcare: Put AI Behind the Scenes</title><meta name="description" content="A practical guide to human-centered AI in healthcare: where AI belongs, how to give nurses and doctors time back, guardrails, and how to measure success.">
+<link rel="canonical" href="https://blog.getservices.ai/blog/human-centered-ai-in-healthcare.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="GetServices.ai Blog"><meta property="og:title" content="Human-Centered AI in Healthcare: Put AI Behind the Scenes">
+<meta property="og:description" content="A practical guide to human-centered AI in healthcare: where AI belongs, how to give nurses and doctors time back, guardrails, and how to measure success."><meta property="og:url" content="https://blog.getservices.ai/blog/human-centered-ai-in-healthcare.html">
+<meta property="og:image" content="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=1200&amp;h=630&amp;fit=crop&amp;q=75&amp;auto=format"><meta property="og:image:alt" content="A smiling doctor in a white coat talking with a patient in a clinic"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Human-Centered AI in Healthcare: Put AI Behind the Scenes"><meta name="twitter:description" content="A practical guide to human-centered AI in healthcare: where AI belongs, how to give nurses and doctors time back, guardrails, and how to measure success."><meta name="twitter:image" content="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=1200&amp;h=630&amp;fit=crop&amp;q=75&amp;auto=format">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Human-Centered AI in Healthcare: Put AI Behind the Scenes", "description": "A practical guide to human-centered AI in healthcare: where AI belongs, how to give nurses and doctors time back, guardrails, and how to measure success.", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "mainEntityOfPage": "https://blog.getservices.ai/blog/human-centered-ai-in-healthcare.html", "author": {"@type": "Person", "name": "Shaheen Arif", "url": "https://blog.getservices.ai/author/shaheen-arif/", "jobTitle": "Founder and Editor", "sameAs": ["https://www.linkedin.com/in/shaheen-arif-338073227/"]}, "publisher": {"@type": "Organization", "name": "GetServices.ai Blog", "url": "https://blog.getservices.ai/", "logo": {"@type": "ImageObject", "url": "https://blog.getservices.ai/apple-touch-icon.png"}}, "image": ["https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=1200&h=630&fit=crop&q=75&auto=format"], "keywords": "human-centered AI in healthcare, healthcare AI, generative AI in healthcare, AI for nurses, clinical AI governance", "citation": ["https://www.linkedin.com/pulse/stop-putting-ai-between-me-my-doctor-how-much-artificial-srbsc/", "https://www.nist.gov/itl/ai-risk-management-framework", "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence", "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/clinical-decision-support-software", "https://www.hhs.gov/hipaa/for-professionals/covered-entities/sample-business-associate-agreement-provisions/index.html", "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GetServices.ai Blog", "item": "https://blog.getservices.ai/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://blog.getservices.ai/blog/"}, {"@type": "ListItem", "position": 3, "name": "Human-Centered AI in Healthcare: Put AI Behind the Scenes", "item": "https://blog.getservices.ai/blog/human-centered-ai-in-healthcare.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is human-centered AI in healthcare?", "acceptedAnswer": {"@type": "Answer", "text": "It is an approach that uses AI to support the relationship between patients and their care team rather than replace it. In practice, that means using AI mostly behind the scenes, keeping clinicians in charge of decisions and always giving patients a way to reach a person."}}, {"@type": "Question", "name": "Where should a clinic start with AI?", "acceptedAnswer": {"@type": "Answer", "text": "Start with a behind-the-scenes task that wastes staff time and carries low risk to patients, such as drafting referral letters or summarizing intake forms. Pilot it with a person reviewing every output and measure the time saved."}}, {"@type": "Question", "name": "Is it safe for patients to talk to AI chatbots?", "acceptedAnswer": {"@type": "Answer", "text": "For simple tasks such as reminders and directions, a well-designed assistant can help. For symptoms, worrying results, complaints or anything urgent, patients should reach a human quickly. Every patient-facing tool needs a visible escalation path and no loops."}}, {"@type": "Question", "name": "Does AI replace doctors or nurses?", "acceptedAnswer": {"@type": "Answer", "text": "No. AI can produce information, drafts and alerts, but a qualified person must make the final decision and remain accountable. The aim is to give clinicians more time with patients, not fewer clinicians."}}, {"@type": "Question", "name": "Can we use public chatbots with patient information?", "acceptedAnswer": {"@type": "Answer", "text": "Not unless the vendor's service is covered by a HIPAA business associate agreement and approved by your organization. Keep protected health information out of public tools."}}, {"@type": "Question", "name": "How do we know if an AI tool is working?", "acceptedAnswer": {"@type": "Answer", "text": "Measure the human time it creates: minutes returned to nurses, less after-hours charting for doctors, faster access to a person and patient feedback. Track errors and overrides too. If a tool saves money but takes time away from patients, redesign it."}}]}</script>
+<style id="fs-footer-css">
+.fs-footer{margin-top:40px;padding:26px 16px 22px;border-top:1px solid rgba(128,128,128,.28);font-size:14px;line-height:1.5}
+.fs-strip{max-width:1100px;margin:0 auto}
+.fs-row{display:flex;flex-wrap:wrap;gap:18px 36px;align-items:center;justify-content:space-between}
+.fs-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.fs-nl{display:flex;flex-wrap:wrap;gap:8px;max-width:470px;margin:0}
+.fs-nl input[type=email]{flex:1 1 210px;min-width:0;min-height:42px;box-sizing:border-box;padding:8px 12px;border:1px solid rgba(128,128,128,.5);border-radius:10px;background:#fff;color:#111;font:inherit;font-size:15px}
+.fs-nl button{min-height:42px;padding:8px 18px;border:0;border-radius:10px;background:var(--fs-accent,#1f2937);color:var(--fs-accent-fg,#fff);font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.fs-consent{flex-basis:100%;display:flex;gap:8px;align-items:flex-start;font-size:12px;line-height:1.4;opacity:.85}
+.fs-consent input{margin:2px 0 0}
+.fs-side{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.fs-soc{display:flex;flex-wrap:wrap;gap:10px}
+.fs-soc a,.fs-soc span{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid rgba(128,128,128,.5);color:inherit;text-decoration:none}
+.fs-contact{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0}
+.fs-contact a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.fs-disclosure{max-width:1100px;margin:14px auto 0;font-size:12px;line-height:1.5;opacity:.8}
+.fs-back-row{margin:0 0 10px;font-size:14px}
+.fs-back{display:inline-flex;align-items:center;gap:6px;color:inherit;text-decoration:none;font-weight:600;opacity:.85}
+.fs-back:hover{opacity:1;text-decoration:underline}
+.fs-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style><style>
+:root{--text:#17211d;--muted:#64706b;--bg:#f7f9f7;--card:#fff;--accent:#176a4b;--accent2:#cf5a1f;--line:#dde5df;--soft:#edf6f0;--shadow:0 14px 38px rgba(23,55,44,.08)}
+@media(prefers-color-scheme:dark){:root{--text:#f0f5f2;--muted:#a8b5ae;--bg:#101713;--card:#17211d;--accent:#67d5a5;--accent2:#ff9a67;--line:#304039;--soft:#1b2c24;--shadow:none}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.72 var(--font-body,system-ui,-apple-system,Segoe UI,Roboto,sans-serif)}h1,h2,h3{font-family:var(--font-heading,inherit)}
+.bb-header{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:3px solid var(--accent)}.bb-header-row{max-width:1120px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.bb-logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font:700 20px/1.2 var(--font-heading,inherit)}.bb-logo img{height:36px;width:auto;display:block;border-radius:8px}.bb-nav{display:flex;gap:6px;flex-wrap:wrap}.bb-nav a{text-decoration:none;color:var(--text);font-size:15px;font-weight:600;padding:7px 12px;border-radius:999px}.bb-nav a:hover{background:var(--soft)}.bb-nav a.bb-cta{background:var(--accent);color:var(--accent-fg,#fff)}@media(max-width:700px){.bb-header{position:static}.bb-logo img{height:30px}.bb-nav a{font-size:14px;padding:6px 10px}}
+a{color:var(--accent-text,var(--accent));text-underline-offset:3px}.site-shell{max-width:1120px;margin:0 auto;padding:24px 18px 72px}.article-card{max-width:900px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,5vw,54px);box-shadow:var(--shadow)}
+.breadcrumb a,.meta{color:var(--muted);font-size:14px}.meta{margin:9px 0 12px}.byline{color:var(--muted);font-size:14px;margin:-4px 0 18px}h1{line-height:1.08;font-size:clamp(32px,5vw,52px);letter-spacing:-.035em;margin:.3em 0 .45em}h2{font-size:clamp(23px,3vw,30px);line-height:1.2;margin:2.15em 0 .65em;letter-spacing:-.02em}h3{font-size:19px;line-height:1.35;margin:1.5em 0 .45em}p{margin:.7em 0}ul,ol{padding-left:1.3em}li{margin:.35em 0}section{margin:0;padding:0}aside{margin:22px 0;padding:16px 18px;border-left:4px solid var(--accent2);background:var(--soft);border-radius:10px}
+.disclosure,.health-note{font-size:13px;color:var(--muted);border-left:3px solid var(--line);padding:8px 0 8px 12px;margin:12px 0 20px}.toc{margin:22px 0 30px;padding:18px 20px;background:var(--soft);border:1px solid var(--line);border-radius:16px}.toc strong{display:block;margin-bottom:8px;color:var(--accent-text,var(--accent))}.toc ol{columns:2;column-gap:36px;margin:0;padding-left:20px}.toc li{break-inside:avoid;font-size:15px}
+#quick-answer{color:var(--accent-text,var(--accent))}#at-a-glance{color:var(--accent-text,var(--accent))}#how-to-choose{color:var(--accent-text,var(--accent))}#limitations-and-checks{color:var(--accent2)}#bottom-line{color:var(--accent-text,var(--accent))}table{width:100%;border-collapse:separate;border-spacing:0;font-size:15px;overflow:hidden;border:1px solid var(--line);border-radius:14px;margin:16px 0 24px}caption{caption-side:top;text-align:left;font-weight:700;padding:0 0 8px;color:var(--muted);font-size:14px}th,td{border-bottom:1px solid var(--line);padding:11px 12px;text-align:left;vertical-align:top}th{background:var(--soft);font-weight:800}tr:last-child td{border-bottom:0}blockquote{border-left:4px solid var(--accent);margin:1.3em 0;padding:4px 0 4px 18px;color:var(--muted)}
+.picks{list-style:none;padding:0;margin:14px 0 8px;display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}.pick{margin:0}.pick a{display:flex;flex-direction:column;height:100%;text-decoration:none;color:var(--text);border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}.pick img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#fff}.pick-name{padding:10px 12px 4px;font-size:14px;line-height:1.35;font-weight:600}.pick-price{padding:0 12px;font-weight:800}.pick-cta{margin-top:auto;padding:10px 12px 12px;color:var(--accent-text,var(--accent));font-size:14px;font-weight:700}.pick-note{font-size:13px;color:var(--muted)}
+.back{margin-top:42px;padding-top:22px;border-top:1px solid var(--line)}@media(max-width:700px){.site-shell{padding:10px 10px 44px}.article-card{border-radius:16px;padding:20px 16px;box-shadow:none}.toc ol{columns:1}table{display:block;overflow-x:auto}h1{font-size:34px}body{font-size:16px}.picks{grid-template-columns:repeat(2,1fr);gap:10px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.site-shell{display:grid;grid-template-columns:minmax(0,900px) 230px;gap:24px;justify-content:center;align-items:start}.site-shell>.article-card{margin:0;width:100%}.side-rail{position:sticky;top:18px;margin:0;padding:14px;border:1px solid var(--line);border-left:1px solid var(--line);border-radius:18px;background:var(--card)}.rail-title{margin:0 0 8px;font-weight:800;font-size:15px}.picks.rail{grid-template-columns:1fr;gap:10px;margin:0}.rail .pick-name{font-size:13px}
+@media(max-width:1100px){.site-shell{grid-template-columns:minmax(0,900px)}.side-rail{position:static}.picks.rail{grid-template-columns:repeat(3,1fr)}}@media(max-width:700px){.picks.rail{grid-template-columns:repeat(2,1fr)}}
+</style><style id="brand-css">:root{--accent:#6d28d9;--accent-fg:#fff;--soft:color-mix(in srgb,#6d28d9 9%,#fff);--line:color-mix(in srgb,#6d28d9 18%,#e5e5e5)}@media(prefers-color-scheme:dark){:root{--accent:color-mix(in srgb,#6d28d9 70%,#fff);--soft:color-mix(in srgb,#6d28d9 16%,#111)}}</style>
+
+<style id="hero-image-style">
+.hero-image {
+    width: 100%;
+    margin: 24px 0 32px;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #0b1225;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1200 / 630;
+    object-fit: cover;
+}
+</style>
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png"><link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><style id="post-extra">
+.post-photo{margin:28px 0}.post-photo img{display:block;width:100%;height:auto;border-radius:12px}
+.post-photo figcaption,.hero-image figcaption{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.45}
+.hero-image figcaption{padding:8px 14px 10px;background:var(--card,#fff)}
+.book-picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:16px 0}
+.book-pick{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--soft)}
+.book-pick p{margin:6px 0}.book-name{font-weight:800}
+.book-cta{display:inline-block;padding:8px 14px;border-radius:999px;background:var(--accent);color:var(--accent-fg)!important;text-decoration:none;font-weight:700}
+</style>
+</head>
+<body><header class="bb-header"><div class="bb-header-row"><a class="bb-logo" href="/" aria-label="GetServices.ai Blog home"><img src="/apple-touch-icon.png" alt="GetServices.ai Blog logo" width="36" height="36"><span>GetServices.ai Blog</span></a><nav class="bb-nav" aria-label="Main"><a href="/">Home</a><a href="/blog/">Guides</a></nav></div></header><main class="site-shell"><article class="article-card">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">GetServices.ai Blog</a> › <a href="/blog/">Blog</a></nav>
+<p class="fs-back-row"><a class="fs-back" href="/blog/" onclick="if(document.referrer&&document.referrer.indexOf(location.host)>-1&&history.length>1){history.back();return false}"><span aria-hidden="true">&larr;</span> Back</a></p><h1>Human-Centered AI in Healthcare: Put AI Behind the Scenes, Not Between Patient and Doctor</h1>
+<figure class="hero-image">
+    <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=1600&amp;q=80&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=800&amp;q=80&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=1600&amp;q=80&amp;auto=format&amp;fit=crop 1600w, https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=2400&amp;q=80&amp;auto=format&amp;fit=crop 2400w, https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=3840&amp;q=80&amp;auto=format&amp;fit=crop 3840w" sizes="(max-width: 900px) 100vw, 900px" alt="A smiling doctor in a white coat talking with a patient in a clinic" width="1600" height="1043" loading="eager" decoding="async" fetchpriority="high">
+    <figcaption>Photo: <a href="https://unsplash.com/photos/doctor-talking-to-patient-in-clinic-tl447mekwuQ" rel="noopener" target="_blank">National Cancer Institute</a> on <a href="https://unsplash.com" rel="noopener" target="_blank">Unsplash</a></figcaption>
+</figure>
+<p class="byline">By <a href="/author/shaheen-arif/" rel="author">Shaheen Arif</a>, Founder and Editor · Editorially reviewed by <a href="https://www.linkedin.com/in/talha-naeem-choudary-2a4792376/" rel="noopener" target="_blank">Talha N. Ch</a> for clarity, sourcing and accuracy · Updated <time datetime="2026-12-07">December 7, 2026</time></p><nav class="toc" aria-label="On this page"><strong>On this page</strong><ol><li><a href="#quick-answer">Quick answer</a></li><li><a href="#key-takeaways">Key takeaways</a></li><li><a href="#ask-a-better-question">Ask a better question: where should AI sit?</a></li><li><a href="#trust-not-only-information">Healthcare is a trust problem, not only an information problem</a></li><li><a href="#three-zones">A simple framework: three zones for AI in care</a></li><li><a href="#behind-the-scenes">Behind the scenes: where AI earns its place</a></li><li><a href="#give-nurses-time-back">Give nurses their time back</a></li><li><a href="#give-doctors-attention-back">Give doctors their attention back</a></li><li><a href="#healing-environment">The room itself: AI and the healing environment</a></li><li><a href="#no-fake-empathy">No fake empathy, and always a way to reach a human</a></li><li><a href="#where-ai-transforms-care">Where AI can transform care, with a clinician in charge</a></li><li><a href="#guardrails">Guardrails: accountability, validation, monitoring and honesty</a></li><li><a href="#measure-human-time">Measure AI by the human time it creates</a></li><li><a href="#thirty-day-plan">A 30-day starting plan for a clinic or small practice</a></li><li><a href="#books-worth-reading">Books worth reading on AI in healthcare</a></li><li><a href="#how-getservices-helps">How GetServices.ai helps</a></li><li><a href="#build-around-the-relationship">Build AI around the relationship, not inside it</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li><li><a href="#related-guides">Related guides</a></li><li><a href="#sources-and-further-reading">Sources and further reading</a></li></ol></nav>
+<p>Most debates about artificial intelligence in hospitals start with the wrong question: how much AI do we need? A better question is where AI should sit so that care feels more human, not less. This guide sets out a practical answer for clinics, hospitals and the small health businesses that serve them. It builds on our founder's LinkedIn essay, <a href="https://www.linkedin.com/pulse/stop-putting-ai-between-me-my-doctor-how-much-artificial-srbsc/" rel="noopener" target="_blank">Stop Putting AI Between Me and My Doctor</a>, and turns its ideas into a plan you can use: put AI behind the scenes, keep it beside clinicians where it helps them decide, and keep it out of the moments that belong to people.</p>
+
+<section>
+<h2 id="quick-answer">Quick answer</h2>
+<p>Human-centered AI in healthcare means using AI to remove the work that keeps doctors and nurses away from patients, not to stand between them. Use it first for invisible jobs such as drafting notes, summarizing records, flagging medication conflicts for review and coordinating beds and supplies. Use it beside clinicians for imaging, decision support and safety checks, with a person who can question or reject every suggestion. Keep it away from moments that need real empathy, and always give patients a fast route to a human. Judge every tool by one test: how much human time and attention it gives back to care.</p>
+</section>
+
+<section>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>The goal is not more AI or less AI. The goal is AI in the right place.</li>
+<li>The best healthcare AI is often invisible to patients: it works before the clinician walks into the room.</li>
+<li>AI can produce information; people make the final decision and stay accountable for it.</li>
+<li>Patient-facing tools need a clear, quick path to a human, and no automation loops.</li>
+<li>Measure success in minutes returned to nurses and doctors, not in features shipped.</li>
+<li>Validation, monitoring for errors and bias, and honest disclosure are part of the product, not extras.</li>
+</ul>
+</section>
+
+<section>
+<h2 id="ask-a-better-question">Ask a better question: where should AI sit?</h2>
+<p>Picture a typical visit. A patient checks in at a kiosk, answers a phone menu, fills out a portal form, waits in front of a screen in the room and then gets a follow-up from a chatbot. Every one of those tools may work. Together they can leave the patient feeling that a machine, not a person, is running their care. Nothing in that chain is wrong because it uses AI. It is wrong because the technology sits in the middle of the relationship.</p>
+<p>Healthcare leaders can avoid this by asking one question before any purchase or pilot: does this tool sit between the patient and the care team, or behind the care team so they can be more present? Tools that sit behind the team, doing preparation, paperwork and coordination, tend to make care feel more human. Tools that sit between, answering, triaging and reassuring in place of a person, need a much higher bar and careful design.</p>
+<p>This is not an argument against innovation. It is an argument for placement. A model that reads a chart and prepares a clean summary before rounds can save a doctor real time. The same model talking to a frightened patient at 2 a.m. without a way to reach a nurse can do real harm.</p>
+</section>
+
+<section>
+<h2 id="trust-not-only-information">Healthcare is a trust problem, not only an information problem</h2>
+<p>Much of the excitement around generative AI treats medicine as an information problem: find the right facts faster and outcomes improve. Information matters, and AI is very good at sorting it. But anyone who has been on the patient's side of a hospital bed knows that care is also about trust. Patients want to know that someone understands their situation, will notice when something changes and will be honest with them when the news is hard.</p>
+<p>Trust is built in small moments: eye contact, a nurse who remembers a name, a doctor who explains a result in plain words and waits for questions. Those moments take time, and time is exactly what clinicians lack. That is the real opportunity. If AI takes over the clerical load that fills a clinician's day, it can return time for those moments. If it replaces them, it erodes the trust that makes treatment work.</p>
+</section>
+
+<section>
+<h2 id="three-zones">A simple framework: three zones for AI in care</h2>
+<p>We use three zones to decide where an AI tool belongs. Most organizations find that sorting their current and planned tools this way makes priorities obvious.</p>
+<table>
+<thead><tr><th>Zone</th><th>What AI does</th><th>Examples</th><th>Who decides</th></tr></thead>
+<tbody>
+<tr><td>Behind the scenes</td><td>Prepares, drafts, sorts and coordinates</td><td>Note drafts, record summaries, bed and supply planning, inbox sorting</td><td>Staff review and sign</td></tr>
+<tr><td>Beside the clinician</td><td>Suggests, flags and highlights</td><td>Imaging reads, medication conflict flags, risk alerts</td><td>The clinician, who can question or reject it</td></tr>
+<tr><td>Human-only moments</td><td>Stays out, or only hands off to a person</td><td>Bad news, consent conversations, comfort, complaints</td><td>People, every time</td></tr>
+</tbody>
+</table>
+<p>Start in the first zone. It carries the lowest risk to patients, it is where clinicians feel the most pain, and it is easy to measure. Move into the second zone with validation and clear accountability. Treat the third zone as protected.</p>
+</section>
+
+<section>
+<h2 id="behind-the-scenes">Behind the scenes: where AI earns its place</h2>
+<p>The most useful healthcare AI is often the kind patients never see. It works before the doctor enters the room, after the nurse leaves it, and in the back office that keeps everything moving. Good candidates include:</p>
+<ul>
+<li><strong>Record summaries before the visit:</strong> a short, sourced summary of recent labs, imaging and notes so the clinician walks in prepared and spends the visit on the patient, not the screen.</li>
+<li><strong>Documentation drafts:</strong> a draft note from the visit that the clinician edits and signs, instead of typing from scratch late at night.</li>
+<li><strong>Medication conflict flags:</strong> possible interactions or duplicate orders surfaced for a pharmacist or prescriber to review.</li>
+<li><strong>Bed, supply and equipment coordination:</strong> forecasting discharges, routing transport and spotting shortages before they delay care.</li>
+<li><strong>Information organized for nurses:</strong> shift handoff summaries, task lists and pending results gathered in one place.</li>
+<li><strong>Administrative automation:</strong> prior authorization packets, referral letters, scheduling and coding suggestions that trained staff check before anything is sent.</li>
+</ul>
+<p>Each of these keeps a person in charge of the result. The AI prepares; a human reviews, edits and signs. That pattern is what makes behind-the-scenes AI both safe and popular with staff.</p>
+<figure class="post-photo"><img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1600&amp;q=80&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&amp;q=80&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1600&amp;q=80&amp;auto=format&amp;fit=crop 1600w, https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=2400&amp;q=80&amp;auto=format&amp;fit=crop 2400w, https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=3840&amp;q=80&amp;auto=format&amp;fit=crop 3840w" sizes="(max-width: 900px) 100vw, 900px" width="1600" height="1067" alt="A clinician typing on a laptop with a stethoscope on the desk" loading="lazy" decoding="async"><figcaption>Behind-the-scenes work, like charting and record review, is where AI can return the most time. Photo: <a href="https://unsplash.com/photos/person-sitting-while-using-laptop-computer-and-green-stethoscope-near-NFvdKIhxYlU" rel="noopener" target="_blank">National Cancer Institute</a> on <a href="https://unsplash.com" rel="noopener" target="_blank">Unsplash</a></figcaption></figure>
+</section>
+
+<section>
+<h2 id="give-nurses-time-back">Give nurses their time back</h2>
+<p>Nurses are the people patients see most, and they carry a heavy load of documentation, searching and coordination. Every minute spent hunting for a supply, re-entering vital signs or chasing a pending result is a minute away from the bedside. Human-centered AI should aim directly at that friction.</p>
+<p>Practical starting points include automatic shift handoff summaries that a nurse checks and adjusts, smarter task lists that group work by room, and alerts that are tuned so they mean something. Alert fatigue is a real risk: a tool that fires constantly teaches staff to ignore it. Ask vendors how they reduce false alarms, and ask your own nurses which alerts they trust.</p>
+<p>Above all, involve nurses from the start. They know which tasks steal time and which shortcuts would create new risks. A tool designed without them will usually add clicks rather than remove them.</p>
+<figure class="post-photo"><img src="https://images.unsplash.com/photo-1765222385397-6c2ea556086f?w=1600&amp;q=80&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1765222385397-6c2ea556086f?w=800&amp;q=80&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1765222385397-6c2ea556086f?w=1600&amp;q=80&amp;auto=format&amp;fit=crop 1600w, https://images.unsplash.com/photo-1765222385397-6c2ea556086f?w=2400&amp;q=80&amp;auto=format&amp;fit=crop 2400w, https://images.unsplash.com/photo-1765222385397-6c2ea556086f?w=3840&amp;q=80&amp;auto=format&amp;fit=crop 3840w" sizes="(max-width: 900px) 100vw, 900px" width="1600" height="1066" alt="A nurse talking with a patient who is sitting in a hospital bed" loading="lazy" decoding="async"><figcaption>Time at the bedside is the measure that matters. Photo: <a href="https://unsplash.com/photos/nurse-talking-to-patient-in-hospital-bed-0Cc92_aPs3A" rel="noopener" target="_blank">Navy Medicine</a> on <a href="https://unsplash.com" rel="noopener" target="_blank">Unsplash</a></figcaption></figure>
+</section>
+
+<section>
+<h2 id="give-doctors-attention-back">Give doctors their attention back</h2>
+<p>Doctors often split their attention between the patient and the computer. Many patients have had a visit where the clinician spent more time facing a screen than facing them. The fix is not to ban the screen. It is to move the screen work out of the visit.</p>
+<p>Ambient documentation tools, which listen to a visit with consent and draft a note afterward, are one example. They can help, but only when the clinician reviews every line, because drafts can contain errors or omissions. A pre-visit summary is another: if the doctor already knows the key facts, the first minutes of the visit can be about the patient's concerns instead of catching up on the chart.</p>
+<p>The test is simple. After the tool is in place, do doctors spend more of the visit looking at the patient? Do they finish their notes during the day instead of at night? If not, the tool is not doing its job, however impressive its demo was.</p>
+</section>
+
+<section>
+<h2 id="healing-environment">The room itself: AI and the healing environment</h2>
+<p>Care does not only happen in conversations. Light, noise, temperature, privacy and sleep all affect how patients feel and recover. AI can help here quietly: adjusting lighting and temperature to a patient's preferences, batching non-urgent checks to protect sleep, lowering alarm noise that does not need to be heard in the room, or offering music and familiar photos from home.</p>
+<p>Any feature that uses personal information, such as photos, voice or sleep data, must respect privacy and consent. Patients and families should know what is collected, where it goes and how to turn it off. A comforting feature that quietly collects more data than it needs is not human-centered.</p>
+</section>
+
+<section>
+<h2 id="no-fake-empathy">No fake empathy, and always a way to reach a human</h2>
+<p>Generative AI can produce warm, sympathetic sentences. That is linguistic empathy: the words sound caring. Human empathy is different. It means another person understands what you are going through and will act on it. Patients can feel the difference, especially when they are scared or in pain.</p>
+<p>Before you put an AI tool in front of patients, ask: should this moment belong to an AI at all? For appointment reminders, directions and simple billing questions, a well-designed assistant can be helpful. For a worrying test result, a complaint, a request for comfort or anything that sounds like an emergency, the right answer is often: get a human.</p>
+<p>Every patient-facing tool needs a clear escalation path. That means a visible option to reach a person, a short wait, and no loops that send the patient back to the start. It also means the AI should recognize signs of distress or urgency and hand off immediately. If your phone tree or chatbot can trap a patient, fix that before adding any new features.</p>
+</section>
+
+<section>
+<h2 id="where-ai-transforms-care">Where AI can transform care, with a clinician in charge</h2>
+<p>Placing AI behind the scenes does not mean thinking small. Some of the most powerful uses sit beside clinicians and help them see more:</p>
+<ul>
+<li><strong>Medical imaging:</strong> highlighting areas on a scan for a radiologist to review, or prioritizing urgent studies in the reading queue.</li>
+<li><strong>Clinical decision support:</strong> surfacing guidelines, risk scores and relevant history at the moment of a decision.</li>
+<li><strong>Medication safety:</strong> catching dosing errors, interactions and allergies before an order reaches the patient.</li>
+<li><strong>Research and population health:</strong> finding patterns across large data sets, matching patients to trials and spotting groups who need outreach.</li>
+<li><strong>Operations and workflow:</strong> predicting demand, staffing and capacity so teams can plan instead of react.</li>
+</ul>
+<p>In each case, the line is the same. AI produces information; a qualified person makes the final decision. In the United States, the FDA's <a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/clinical-decision-support-software" rel="noopener" target="_blank">Clinical Decision Support Software guidance</a> explains which decision-support functions are regulated as medical devices and which are not, and a key theme is whether the clinician can independently review the basis for a recommendation. Even when a tool is not regulated, that principle is worth keeping: a clinician should be able to see why the tool said what it said.</p>
+<figure class="post-photo"><img src="https://images.unsplash.com/photo-1758691462353-36b215702253?w=1600&amp;q=80&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1758691462353-36b215702253?w=800&amp;q=80&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1758691462353-36b215702253?w=1600&amp;q=80&amp;auto=format&amp;fit=crop 1600w, https://images.unsplash.com/photo-1758691462353-36b215702253?w=2400&amp;q=80&amp;auto=format&amp;fit=crop 2400w, https://images.unsplash.com/photo-1758691462353-36b215702253?w=3840&amp;q=80&amp;auto=format&amp;fit=crop 3840w" sizes="(max-width: 900px) 100vw, 900px" width="1600" height="900" alt="A doctor shows an older patient scan results on a tablet in a clinic office" loading="lazy" decoding="async"><figcaption>AI can help find patterns in scans, but the explanation and the decision belong to the doctor and the patient. Photo: <a href="https://unsplash.com/photos/doctor-shows-patient-brain-scans-on-tablet-X_tBkG0U9yM" rel="noopener" target="_blank">Vitaly Gariev</a> on <a href="https://unsplash.com" rel="noopener" target="_blank">Unsplash</a></figcaption></figure>
+</section>
+
+<section>
+<h2 id="guardrails">Guardrails: accountability, validation, monitoring and honesty</h2>
+<p>Human-centered AI is not only about placement. It also needs guardrails that keep people safe when the technology gets something wrong, which it will. We recommend five:</p>
+<ol>
+<li><strong>Clear accountability:</strong> name the person or team responsible for each tool, its results and its retirement.</li>
+<li><strong>Local validation:</strong> test the tool on your own patients and workflows before relying on it. A model that performed well elsewhere may not perform well for your population.</li>
+<li><strong>Ongoing monitoring:</strong> watch for errors, bias against particular groups and drift as data and practice change. Set thresholds that trigger a review.</li>
+<li><strong>The right to question:</strong> make it easy for clinicians to challenge or override a suggestion, and treat overrides as useful feedback, not defiance.</li>
+<li><strong>Honest disclosure:</strong> tell patients when AI plays a meaningful role in their care or communication, in plain language.</li>
+</ol>
+<p>Frameworks can help structure this work. The <a href="https://www.nist.gov/itl/ai-risk-management-framework" rel="noopener" target="_blank">NIST AI Risk Management Framework</a> is a voluntary framework organized around four functions: govern, map, measure and manage. NIST's <a href="https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence" rel="noopener" target="_blank">Generative AI Profile (NIST AI 600-1)</a> adds risks specific to generative tools, such as made-up content. For any tool that handles protected health information, HIPAA rules apply, and a vendor that creates, receives or maintains that information for you generally needs a business associate agreement; HHS publishes <a href="https://www.hhs.gov/hipaa/for-professionals/covered-entities/sample-business-associate-agreement-provisions/index.html" rel="noopener" target="_blank">sample business associate agreement provisions</a>. Never paste patient information into a public chatbot that is not covered by such an agreement.</p>
+<p>For a closer look at what goes wrong when these guardrails are missing, read our guide to <a href="/blog/hidden-cost-of-ai-failures-healthcare/">the hidden cost of AI failures in healthcare</a>.</p>
+</section>
+
+<section>
+<h2 id="measure-human-time">Measure AI by the human time it creates</h2>
+<p>Most AI projects are judged by accuracy, adoption or cost savings. Those matter, but they miss the point of human-centered care. The most important number is how much human time and attention the tool gives back. Useful questions include:</p>
+<ul>
+<li>How many minutes per shift did nurses gain for direct patient care?</li>
+<li>How much less time do doctors spend on notes after clinic hours?</li>
+<li>Do patients report that their clinician listened and explained things clearly?</li>
+<li>How quickly can a patient reach a person when they need one?</li>
+<li>How often do clinicians override the tool, and why?</li>
+<li>Did errors, delays or complaints go up or down after launch?</li>
+</ul>
+<p>Measure before and after. If a tool saves money but takes time away from patients, it has failed the human test, and you should redesign it or retire it.</p>
+</section>
+
+<section>
+<h2 id="thirty-day-plan">A 30-day starting plan for a clinic or small practice</h2>
+<p>You do not need a large budget to start well. A small practice or clinic can follow this plan:</p>
+<ol>
+<li><strong>Week 1, listen:</strong> ask front-desk staff, nurses and clinicians which tasks waste the most time. Write down the top five.</li>
+<li><strong>Week 1, map:</strong> place each current or planned AI tool into the three zones above. Flag anything that sits between patients and staff.</li>
+<li><strong>Week 2, choose one behind-the-scenes task:</strong> for example, drafting referral letters or summarizing intake forms. Confirm the vendor will sign a business associate agreement if patient information is involved.</li>
+<li><strong>Week 3, pilot with review:</strong> run the tool on a small scale with a person checking every output. Record time saved and every error found.</li>
+<li><strong>Week 4, decide:</strong> keep, adjust or drop the tool based on the human time it created and the errors it caused. Fix any patient-facing escalation gaps you found along the way.</li>
+</ol>
+<p>Repeat the cycle for the next task. Small, well-measured wins build trust with staff faster than a big launch.</p>
+</section>
+
+<section>
+<h2 id="books-worth-reading">Books worth reading on AI in healthcare</h2>
+<p>If you want to go deeper, these two books are good companions to this guide. Check the edition, format and today's price on the listing before you buy.</p>
+<div class="book-picks">
+<div class="book-pick"><p class="book-name"><a href="https://www.amazon.com/dp/1541644646?tag=get786-20" rel="sponsored nofollow noopener" target="_blank">Deep Medicine: How Artificial Intelligence Can Make Healthcare Human Again</a></p><p>By Eric Topol (Basic Books). A cardiologist's case for using AI to give clinicians back the time and attention patients need, which is the same idea at the heart of this guide.</p><p><a class="book-cta" href="https://www.amazon.com/dp/1541644646?tag=get786-20" rel="sponsored nofollow noopener" target="_blank">See it on Amazon</a></p></div>
+<div class="book-pick"><p class="book-name"><a href="https://www.amazon.com/dp/0138200130?tag=get786-20" rel="sponsored nofollow noopener" target="_blank">The AI Revolution in Medicine: GPT-4 and Beyond</a></p><p>By Peter Lee, Carey Goldberg and Isaac Kohane (Pearson). An early, hands-on look at what large language models can and cannot do in medicine, including where they make mistakes.</p><p><a class="book-cta" href="https://www.amazon.com/dp/0138200130?tag=get786-20" rel="sponsored nofollow noopener" target="_blank">See it on Amazon</a></p></div>
+</div>
+<p class="disclosure">As an Amazon Associate, GetServices.ai Blog earns from qualifying purchases, at no extra cost to you. That never decides which books we recommend.</p>
+</section>
+
+<section>
+<h2 id="how-getservices-helps">How GetServices.ai helps</h2>
+<p>GetServices.ai helps small businesses and regulated teams put AI to work safely. For healthcare organizations, that usually starts with the behind-the-scenes zone: mapping where staff lose time, choosing tools that keep a human in charge, checking privacy and vendor agreements, and setting up simple measures of time saved. Our short film <a href="https://www.youtube.com/watch?v=0MfFIo6yUC0" rel="noopener" target="_blank">Careful Hands: Using Generative AI Safely in Health Care</a> walks through the same ideas in about fifteen minutes. If you run a medical practice and want help with documentation and coding, our sister service Mass Medical Coding explains <a href="https://massmedicalcoding.com/blog/ai-in-medical-coding-human-in-the-loop">how to use AI in medical coding with a human coder in charge</a>. To talk about your own project, see our <a href="/blog/getservices-ai-services-guide/">services guide</a> or email <a href="mailto:agents@getservices.ai">agents@getservices.ai</a>.</p>
+</section>
+
+<section>
+<h2 id="build-around-the-relationship">Build AI around the relationship, not inside it</h2>
+<p>The best picture of healthcare AI is not a robot doctor. It is a care team of doctor, nurse and patient, with AI working for the team in the background. The order matters: AI serves the team, and the team serves the patient. When that order flips, care becomes faster but lonelier.</p>
+<p>Knowing where not to use AI is as important as knowing where to use it. Do not use AI to remove humans from healthcare. Use it to remove the things that prevent humans from caring for one another.</p>
+<figure class="post-photo"><img src="https://images.unsplash.com/photo-1478476868527-002ae3f3e159?w=1600&amp;q=80&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1478476868527-002ae3f3e159?w=800&amp;q=80&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1478476868527-002ae3f3e159?w=1600&amp;q=80&amp;auto=format&amp;fit=crop 1600w, https://images.unsplash.com/photo-1478476868527-002ae3f3e159?w=2400&amp;q=80&amp;auto=format&amp;fit=crop 2400w, https://images.unsplash.com/photo-1478476868527-002ae3f3e159?w=3840&amp;q=80&amp;auto=format&amp;fit=crop 3840w" sizes="(max-width: 900px) 100vw, 900px" width="1600" height="1066" alt="Two people holding hands in a gesture of comfort" loading="lazy" decoding="async"><figcaption>Technology should protect moments like this, not replace them. Photo: <a href="https://unsplash.com/photos/people-holding-hands-in-white-shirt-yfmjALh1S6s" rel="noopener" target="_blank">Matheus Ferrero</a> on <a href="https://unsplash.com" rel="noopener" target="_blank">Unsplash</a></figcaption></figure>
+</section>
+
+<section>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3>What is human-centered AI in healthcare?</h3>
+<p>It is an approach that uses AI to support the relationship between patients and their care team rather than replace it. In practice, that means using AI mostly behind the scenes, keeping clinicians in charge of decisions and always giving patients a way to reach a person.</p>
+<h3>Where should a clinic start with AI?</h3>
+<p>Start with a behind-the-scenes task that wastes staff time and carries low risk to patients, such as drafting referral letters or summarizing intake forms. Pilot it with a person reviewing every output and measure the time saved.</p>
+<h3>Is it safe for patients to talk to AI chatbots?</h3>
+<p>For simple tasks such as reminders and directions, a well-designed assistant can help. For symptoms, worrying results, complaints or anything urgent, patients should reach a human quickly. Every patient-facing tool needs a visible escalation path and no loops.</p>
+<h3>Does AI replace doctors or nurses?</h3>
+<p>No. AI can produce information, drafts and alerts, but a qualified person must make the final decision and remain accountable. The aim is to give clinicians more time with patients, not fewer clinicians.</p>
+<h3>Can we use public chatbots with patient information?</h3>
+<p>Not unless the vendor's service is covered by a HIPAA business associate agreement and approved by your organization. Keep protected health information out of public tools.</p>
+<h3>How do we know if an AI tool is working?</h3>
+<p>Measure the human time it creates: minutes returned to nurses, less after-hours charting for doctors, faster access to a person and patient feedback. Track errors and overrides too. If a tool saves money but takes time away from patients, redesign it.</p>
+</section>
+
+<section>
+<h2 id="related-guides">Related guides</h2>
+<ul>
+<li><a href="/blog/hidden-cost-of-ai-failures-healthcare/">The hidden cost of AI failures in healthcare</a></li>
+<li><a href="/blog/best-ai-tools-for-small-business-compliance.html">Choosing the best AI tools for small business compliance</a></li>
+<li><a href="/blog/best-ai-books-for-business-owners-cyber-monday.html">Best AI books for business owners</a></li>
+<li><a href="/blog/getservices-ai-services-guide/">GetServices.ai services guide</a></li>
+</ul>
+<p>Need help putting this into practice? Start with our <a href="/blog/getservices-ai-services-guide/">services guide</a>, browse <a href="/blog/">all articles</a>, or learn more <a href="/author/shaheen-arif/">about the author</a>.</p>
+</section>
+
+<section>
+<h2 id="sources-and-further-reading">Sources and further reading</h2>
+<ul>
+<li><a href="https://www.linkedin.com/pulse/stop-putting-ai-between-me-my-doctor-how-much-artificial-srbsc/" rel="noopener" target="_blank">Stop Putting AI Between Me and My Doctor</a>: the GetServices.ai LinkedIn essay this guide builds on.</li>
+<li><a href="https://www.nist.gov/itl/ai-risk-management-framework" rel="noopener" target="_blank">NIST AI Risk Management Framework</a>: a voluntary framework for managing AI risks, organized around govern, map, measure and manage.</li>
+<li><a href="https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence" rel="noopener" target="_blank">NIST AI 600-1: Generative AI Profile</a>: risks specific to generative AI and suggested actions.</li>
+<li><a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/clinical-decision-support-software" rel="noopener" target="_blank">FDA: Clinical Decision Support Software guidance</a>: which decision-support software functions are and are not regulated as devices.</li>
+<li><a href="https://www.hhs.gov/hipaa/for-professionals/covered-entities/sample-business-associate-agreement-provisions/index.html" rel="noopener" target="_blank">HHS: Sample business associate agreement provisions</a>: what HIPAA expects in contracts with vendors that handle patient information.</li>
+<li><a href="https://www.hhs.gov/hipaa/for-professionals/privacy/index.html" rel="noopener" target="_blank">HHS: The HIPAA Privacy Rule</a>: the basic rules for protecting patient information.</li>
+</ul>
+</section>
+
+<p class="back"><a href="/blog/">← More guides</a></p></article></main><footer class="fs-footer" style="--fs-accent:#6d28d9;--fs-accent-fg:#fff"><div class="fs-strip"><div class="fs-row"><div class="fs-nl-wrap"><p class="fs-title">Get new picks and deals by email</p><form class="fs-nl" action="https://bostondaily.us/api/subscribe" method="POST" data-fs-newsletter data-w3f><input type="hidden" name="site" value="blog.getservices.ai"><input type="hidden" name="from_name" value="GetServices.ai Blog"><input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true"><label class="fs-sr" for="fs-email">Email address</label><input id="fs-email" type="email" name="email" required autocomplete="email" placeholder="Your email address"><button type="submit">Subscribe</button><label class="fs-consent"><input type="checkbox" name="consent" value="yes" required> I agree to receive emails from GetServices.ai Blog. Unsubscribe anytime.</label></form></div><div class="fs-side"><div class="fs-soc" aria-label="Follow GetServices.ai Blog"><a href="https://www.linkedin.com/company/www-getservices-ai/" target="_blank" rel="noopener noreferrer me" aria-label="GetServices.ai on LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.31-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21H9z"/></svg></a><a href="https://www.facebook.com/profile.php?id=61593811161300" target="_blank" rel="noopener noreferrer me" aria-label="GetServices.ai on Facebook"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V9c0-.6.4-1 1-1z"/></svg></a><a href="https://x.com/getservicesai" target="_blank" rel="noopener noreferrer me" aria-label="GetServices.ai on X"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M4 4h4.6l3.8 5.3L17 4h2.6l-6 7 6.6 9h-4.6l-4.1-5.6L6.6 20H4l6.4-7.4z"/></svg></a><a href="https://www.instagram.com/getservices.ai/" target="_blank" rel="noopener noreferrer me" aria-label="GetServices.ai on Instagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg></a><a href="https://www.youtube.com/@Agent4Business" target="_blank" rel="noopener noreferrer me" aria-label="GetServices.ai on YouTube"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5a2.7 2.7 0 0 0-1.9 1.9C2 8.9 2 12 2 12s0 3.1.4 4.8a2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9c.4-1.7.4-4.8.4-4.8s0-3.1-.4-4.8zM10 15.2V8.8l5.2 3.2z"/></svg></a></div><p class="fs-contact"><a href="mailto:agents@getservices.ai">agents@getservices.ai</a><a href="tel:+13137291534">313-729-1534</a></p></div></div></div><p class="fs-disclosure">Affiliate disclosure: some links on this site are affiliate links. If you buy through them, we may earn a commission at no extra cost to you.</p></footer><script id="w3f-handler">(function(){function msg(f){var m=f.querySelector(".w3f-msg");if(!m){m=document.createElement("p");m.className="w3f-msg";m.setAttribute("role","status");m.style.cssText="flex-basis:100%;width:100%;margin:8px 0 0;font-size:14px;line-height:1.4";f.appendChild(m);}return m}document.addEventListener("submit",function(e){var f=e.target;if(!f||!f.matches||!f.matches("form[data-w3f]"))return;e.preventDefault();e.stopImmediatePropagation();var m=msg(f),b=f.querySelector("button[type=submit],button:not([type]),input[type=submit]");if(b)b.disabled=true;m.textContent="Sending…";fetch(f.action,{method:"POST",headers:{Accept:"application/json"},body:new FormData(f)}).then(function(r){return r.json().catch(function(){return{success:r.ok}})}).then(function(d){if(!d||!d.success)throw 0;m.textContent="Thanks! You are subscribed.";f.reset();}).catch(function(){m.textContent="Sorry, that did not go through. Please try again or email agents@getservices.ai."}).then(function(){if(b)b.disabled=false})},true);})();</script></body></html>
