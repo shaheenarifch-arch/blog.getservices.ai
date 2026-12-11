@@ -121,5 +121,26 @@
     "description": "AI chatbot cost for small businesses in 2026: prices from Intercom, Tidio, Botpress, OpenAI and Claude, hidden costs, a worked monthly example and ROI math.",
     "file": "ai-chatbot-cost-small-business.html",
     "date": "2026-12-07"
+  },
+  {
+    "keyword": "AI for strategic decisions",
+    "title": "AI for Strategic Decisions: A Practical Guide for Small Business Leaders",
+    "description": "A practical executive guide to using AI for strategic decisions: a repeatable workflow, pressure-testing methods, data guardrails, questions to ask first.",
+    "file": "ai-for-strategic-decisions-a-practical-guide-for-small-busin.html",
+    "date": "2026-12-11"
+  },
+  {
+    "keyword": "business automation with AI",
+    "title": "Business Automation with AI: A Practical Guide for US Small Businesses",
+    "description": "A practical guide to AI business automation for US small business owners: audit processes, pick first workflows, protect data, and measure results.",
+    "file": "business-automation-with-ai-a-practical-guide-for-us-small-b.html",
+    "date": "2026-12-11"
+  },
+  {
+    "keyword": "launching a product with AI",
+    "title": "How to Launch a Product with AI: A Practical Guide for Small Teams",
+    "description": "A practical guide to launching a product with AI: define the promise, map the job, test for trust, and plan a launch small teams can actually run.",
+    "file": "how-to-launch-a-product-with-ai-a-practical-guide-for-small-.html",
+    "date": "2026-12-11"
   }
 ]
