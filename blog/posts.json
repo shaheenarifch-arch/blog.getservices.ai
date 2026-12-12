@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-11",
+    "description": "How to bring coding agents into legacy enterprise systems safely: read-only exploration, context packs, plan gates, review before merge and embedded field engineers.",
+    "file": "gated-genai-delivery-brownfield-systems.html",
+    "keyword": "gated GenAI delivery brownfield systems",
+    "title": "Gated GenAI Delivery on Brownfield Systems (Partner Guide)"
+  },
+  {
+    "date": "2026-12-11",
+    "description": "A draft-only AI workflow for small service businesses: classify enquiries, flag missing details, prevent duplicate replies and keep a person approving every reply.",
+    "file": "ai-triage-enquiries-small-service-business.html",
+    "keyword": "AI enquiry triage small service business",
+    "title": "AI Enquiry Triage for Small Service Businesses (Partner Guide)"
+  },
+  {
     "keyword": "human-centered AI in healthcare",
     "title": "Human-Centered AI in Healthcare: Put AI Behind the Scenes",
     "description": "A practical guide to human-centered AI in healthcare: where AI belongs, how to give nurses and doctors time back, guardrails, and how to measure success.",
