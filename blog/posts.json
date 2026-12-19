@@ -156,5 +156,19 @@
     "description": "A practical guide to launching a product with AI: define the promise, map the job, test for trust, and plan a launch small teams can actually run.",
     "file": "how-to-launch-a-product-with-ai-a-practical-guide-for-small-.html",
     "date": "2026-12-11"
+  },
+  {
+    "keyword": "how small businesses can use ai chatbots for customer service",
+    "title": "How Small Businesses Can Use AI Chatbots for Customer Service",
+    "description": "Learn how small businesses can use ai chatbots for customer service, plus common problems, fixes, quick checks, and when to stop and contact your vendor.",
+    "file": "how-small-businesses-can-use-ai-chatbots-for-customer-service.html",
+    "date": "2026-12-19",
+    "archetype": "problem_solution",
+    "archetype_confidence": 0.57,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 7.88
   }
 ]
