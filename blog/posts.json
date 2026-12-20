@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-20",
+  "description": "How to plan enterprise GPU infrastructure: NVIDIA GPU families, LLM memory math, multi-GPU design, cloud vs on-prem, cost and TCO examples, security and a roadmap.",
+  "file": "gpu-infrastructure-enterprise-ai.html",
+  "keyword": "GPU infrastructure for enterprise AI",
+  "title": "GPU Infrastructure for Enterprise AI 2027: GPUs, Costs, Design"
+ },
+ {
+  "date": "2026-12-20",
   "description": "How to integrate ServiceNow with agentic AI: native vs external AI, a 7-layer architecture, incident, catalog, change and CMDB use cases, API security and ROI.",
   "file": "servicenow-agentic-ai-integration.html",
   "keyword": "ServiceNow agentic AI integration",
