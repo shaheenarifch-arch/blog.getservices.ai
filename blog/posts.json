@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-20",
+  "description": "How to deploy private LLMs: hosting options, an eight-layer architecture, GPU sizing and memory math, vLLM serving, security, RAG, HIPAA and a worked cost model.",
+  "file": "private-llm-deployment.html",
+  "keyword": "private LLM deployment",
+  "title": "Private LLM Deployment Guide 2027: GPUs, Security, RAG, Costs"
+ },
+ {
+  "date": "2026-12-20",
   "description": "How to protect PHI when using generative AI, private LLMs and RAG in healthcare: HIPAA rules, BAAs, de-identification, secure architecture and a rollout roadmap.",
   "file": "hipaa-phi-generative-ai.html",
   "keyword": "HIPAA and generative AI",
