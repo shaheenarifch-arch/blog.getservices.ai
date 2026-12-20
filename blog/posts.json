@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-20",
+  "description": "How to prepare your enterprise for AI in 2027: readiness assessment, secure architecture, data, agentic workflows, governance and a 12-month roadmap.",
+  "file": "ai-ready-enterprise-2027.html",
+  "keyword": "AI-ready enterprise",
+  "title": "How to Build an AI-Ready Enterprise in 2027: Complete Guide"
+ },
+ {
+  "date": "2026-12-20",
   "description": "Understand AI hacking: prompt injection, data poisoning, model theft, unsafe AI agents, privacy leaks and practical defenses for enterprise AI systems, mapped to OWASP and NIST.",
   "file": "ai-hacking-llm-security-defense.html",
   "keyword": "AI hacking",
