@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-20",
+  "description": "How AI helps medical billing and coding: ICD-10 and CPT coding assistance, claim scrubbing, denial management, prior authorization, HIPAA safeguards and ROI.",
+  "file": "ai-medical-billing-coding.html",
+  "keyword": "AI in medical billing and coding",
+  "title": "AI in Medical Billing and Coding 2027: RCM, ICD-10, CPT, Claims"
+ },
+ {
+  "date": "2026-12-20",
   "description": "How to deploy private LLMs: hosting options, an eight-layer architecture, GPU sizing and memory math, vLLM serving, security, RAG, HIPAA and a worked cost model.",
   "file": "private-llm-deployment.html",
   "keyword": "private LLM deployment",
