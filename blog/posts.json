@@ -1,6 +1,20 @@
 [
  {
   "date": "2026-12-20",
+  "description": "How to protect PHI when using generative AI, private LLMs and RAG in healthcare: HIPAA rules, BAAs, de-identification, secure architecture and a rollout roadmap.",
+  "file": "hipaa-phi-generative-ai.html",
+  "keyword": "HIPAA and generative AI",
+  "title": "HIPAA and Generative AI 2027: Protecting PHI in Healthcare AI"
+ },
+ {
+  "date": "2026-12-20",
+  "description": "How to build secure agentic AI: a seven-layer architecture, multi-agent orchestration, tool security, human approvals, evaluation, costs and a 12-month roadmap.",
+  "file": "agentic-ai-architecture.html",
+  "keyword": "agentic AI architecture",
+  "title": "Agentic AI Architecture Guide 2027: Enterprise AI Agents"
+ },
+ {
+  "date": "2026-12-20",
   "description": "How to prepare your enterprise for AI in 2027: readiness assessment, secure architecture, data, agentic workflows, governance and a 12-month roadmap.",
   "file": "ai-ready-enterprise-2027.html",
   "keyword": "AI-ready enterprise",
