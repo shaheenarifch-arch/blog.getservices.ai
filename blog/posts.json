@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-20",
+  "description": "How hospitals and healthcare organizations build AI governance: committees, risk tiers, HIPAA, FDA, NIST AI RMF, ISO 42001, validation, bias, agents and a roadmap.",
+  "file": "ai-governance-healthcare.html",
+  "keyword": "AI governance in healthcare",
+  "title": "AI Governance in Healthcare 2027: HIPAA, Safety and Compliance"
+ },
+ {
+  "date": "2026-12-20",
   "description": "How to build enterprise RAG: a 9-layer architecture, ingestion, chunking, embeddings, vector databases, hybrid search, Graph RAG, security and evaluation.",
   "file": "enterprise-rag-architecture.html",
   "keyword": "enterprise RAG architecture",
