@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Measuring AI ROI: Evaluation, Costs, and Real Business Outcomes</title><link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="How to measure AI return on investment honestly: outcome metrics, baselines and control groups, a full cost model, a worked ROI example, quality guardrails and how to report results.">
+<link rel="canonical" href="https://blog.getservices.ai/blog/measuring-ai-roi.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="GetServices.ai Blog"><meta property="og:title" content="Measuring AI ROI: Evaluation, Costs, and Real Business Outcomes">
+<meta property="og:description" content="How to measure AI return on investment honestly: outcome metrics, baselines and control groups, a full cost model, a worked ROI example, quality guardrails and how to report results."><meta property="og:url" content="https://blog.getservices.ai/blog/measuring-ai-roi.html">
+<meta property="og:image" content="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&amp;fit=crop&amp;w=1600&amp;h=840&amp;q=80"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Measuring AI ROI: Evaluation, Costs, and Real Business Outcomes"><meta name="twitter:description" content="How to measure AI return on investment honestly: outcome metrics, baselines and control groups, a full cost model, a worked ROI example, quality guardrails and how to report results."><meta name="twitter:image" content="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&amp;fit=crop&amp;w=1600&amp;h=840&amp;q=80">
+<style id="fs-footer-css">
+.fs-footer{margin-top:40px;padding:26px 16px 22px;border-top:1px solid rgba(128,128,128,.28);font-size:14px;line-height:1.5}
+.fs-strip{max-width:1100px;margin:0 auto}
+.fs-row{display:flex;flex-wrap:wrap;gap:18px 36px;align-items:center;justify-content:space-between}
+.fs-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.fs-nl{display:flex;flex-wrap:wrap;gap:8px;max-width:470px;margin:0}
+.fs-nl input[type=email]{flex:1 1 210px;min-width:0;min-height:42px;box-sizing:border-box;padding:8px 12px;border:1px solid rgba(128,128,128,.5);border-radius:10px;background:#fff;color:#111;font:inherit;font-size:15px}
+.fs-nl button{min-height:42px;padding:8px 18px;border:0;border-radius:10px;background:var(--fs-accent,#1f2937);color:var(--fs-accent-fg,#fff);font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.fs-consent{flex-basis:100%;display:flex;gap:8px;align-items:flex-start;font-size:12px;line-height:1.4;opacity:.85}
+.fs-consent input{margin:2px 0 0}
+.fs-side{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.fs-soc{display:flex;flex-wrap:wrap;gap:10px}
+.fs-soc a,.fs-soc span{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid rgba(128,128,128,.5);color:inherit;text-decoration:none}
+.fs-contact{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0}
+.fs-contact a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.fs-disclosure{max-width:1100px;margin:14px auto 0;font-size:12px;line-height:1.5;opacity:.8}
+.fs-back-row{margin:0 0 10px;font-size:14px}
+.fs-back{display:inline-flex;align-items:center;gap:6px;color:inherit;text-decoration:none;font-weight:600;opacity:.85}
+.fs-back:hover{opacity:1;text-decoration:underline}
+.fs-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style><style>
+:root{--text:#17211d;--muted:#64706b;--bg:#f7f9f7;--card:#fff;--accent:#176a4b;--accent2:#cf5a1f;--line:#dde5df;--soft:#edf6f0;--shadow:0 14px 38px rgba(23,55,44,.08)}
+@media(prefers-color-scheme:dark){:root{--text:#f0f5f2;--muted:#a8b5ae;--bg:#101713;--card:#17211d;--accent:#67d5a5;--accent2:#ff9a67;--line:#304039;--soft:#1b2c24;--shadow:none}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.72 var(--font-body,system-ui,-apple-system,Segoe UI,Roboto,sans-serif)}h1,h2,h3{font-family:var(--font-heading,inherit)}
+.bb-header{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:3px solid var(--accent)}.bb-header-row{max-width:1120px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.bb-logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font:700 20px/1.2 var(--font-heading,inherit)}.bb-logo img{height:36px;width:auto;display:block;border-radius:8px}.bb-nav{display:flex;gap:6px;flex-wrap:wrap}.bb-nav a{text-decoration:none;color:var(--text);font-size:15px;font-weight:600;padding:7px 12px;border-radius:999px}.bb-nav a:hover{background:var(--soft)}.bb-nav a.bb-cta{background:var(--accent);color:var(--accent-fg,#fff)}@media(max-width:700px){.bb-header{position:static}.bb-logo img{height:30px}.bb-nav a{font-size:14px;padding:6px 10px}}
+a{color:var(--accent-text,var(--accent));text-underline-offset:3px}.site-shell{max-width:1120px;margin:0 auto;padding:24px 18px 72px}.article-card{max-width:900px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,5vw,54px);box-shadow:var(--shadow)}
+.breadcrumb a,.meta{color:var(--muted);font-size:14px}.meta{margin:9px 0 12px}.byline{color:var(--muted);font-size:14px;margin:-4px 0 18px}h1{line-height:1.08;font-size:clamp(32px,5vw,52px);letter-spacing:-.035em;margin:.3em 0 .45em}h2{font-size:clamp(23px,3vw,30px);line-height:1.2;margin:2.15em 0 .65em;letter-spacing:-.02em}h3{font-size:19px;line-height:1.35;margin:1.5em 0 .45em}p{margin:.7em 0}ul,ol{padding-left:1.3em}li{margin:.35em 0}section{margin:0;padding:0}aside{margin:22px 0;padding:16px 18px;border-left:4px solid var(--accent2);background:var(--soft);border-radius:10px}
+.disclosure,.health-note{font-size:13px;color:var(--muted);border-left:3px solid var(--line);padding:8px 0 8px 12px;margin:12px 0 20px}.toc{margin:22px 0 30px;padding:18px 20px;background:var(--soft);border:1px solid var(--line);border-radius:16px}.toc strong{display:block;margin-bottom:8px;color:var(--accent-text,var(--accent))}.toc ol{columns:2;column-gap:36px;margin:0;padding-left:20px}.toc li{break-inside:avoid;font-size:15px}
+#quick-answer{color:var(--accent-text,var(--accent))}#at-a-glance{color:var(--accent-text,var(--accent))}#how-to-choose{color:var(--accent-text,var(--accent))}#limitations-and-checks{color:var(--accent2)}#bottom-line{color:var(--accent-text,var(--accent))}table{width:100%;border-collapse:separate;border-spacing:0;font-size:15px;overflow:hidden;border:1px solid var(--line);border-radius:14px;margin:16px 0 24px}caption{caption-side:top;text-align:left;font-weight:700;padding:0 0 8px;color:var(--muted);font-size:14px}th,td{border-bottom:1px solid var(--line);padding:11px 12px;text-align:left;vertical-align:top}th{background:var(--soft);font-weight:800}tr:last-child td{border-bottom:0}blockquote{border-left:4px solid var(--accent);margin:1.3em 0;padding:4px 0 4px 18px;color:var(--muted)}
+.picks{list-style:none;padding:0;margin:14px 0 8px;display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}.pick{margin:0}.pick a{display:flex;flex-direction:column;height:100%;text-decoration:none;color:var(--text);border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}.pick img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#fff}.pick-name{padding:10px 12px 4px;font-size:14px;line-height:1.35;font-weight:600}.pick-price{padding:0 12px;font-weight:800}.pick-cta{margin-top:auto;padding:10px 12px 12px;color:var(--accent-text,var(--accent));font-size:14px;font-weight:700}.pick-note{font-size:13px;color:var(--muted)}
+.back{margin-top:42px;padding-top:22px;border-top:1px solid var(--line)}@media(max-width:700px){.site-shell{padding:10px 10px 44px}.article-card{border-radius:16px;padding:20px 16px;box-shadow:none}.toc ol{columns:1}table{display:block;overflow-x:auto}h1{font-size:34px}body{font-size:16px}.picks{grid-template-columns:repeat(2,1fr);gap:10px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.site-shell{display:grid;grid-template-columns:minmax(0,900px) 230px;gap:24px;justify-content:center;align-items:start}.site-shell>.article-card{margin:0;width:100%}.side-rail{position:sticky;top:18px;margin:0;padding:14px;border:1px solid var(--line);border-left:1px solid var(--line);border-radius:18px;background:var(--card)}.rail-title{margin:0 0 8px;font-weight:800;font-size:15px}.picks.rail{grid-template-columns:1fr;gap:10px;margin:0}.rail .pick-name{font-size:13px}
+@media(max-width:1100px){.site-shell{grid-template-columns:minmax(0,900px)}.side-rail{position:static}.picks.rail{grid-template-columns:repeat(3,1fr)}}@media(max-width:700px){.picks.rail{grid-template-columns:repeat(2,1fr)}}
+</style><style id="brand-css">:root{--accent:#6d28d9;--accent-fg:#fff;--soft:color-mix(in srgb,#6d28d9 9%,#fff);--line:color-mix(in srgb,#6d28d9 18%,#e5e5e5)}@media(prefers-color-scheme:dark){:root{--accent:color-mix(in srgb,#6d28d9 70%,#fff);--soft:color-mix(in srgb,#6d28d9 16%,#111)}}</style>
+<style id="hero-image-style">.hero-image{width:100%;margin:20px 0 28px;border-radius:18px;overflow:hidden;background:#0b1225;box-shadow:0 10px 30px rgba(0,0,0,.18)}.hero-image img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover}.hero-image figcaption{font-size:12px;color:var(--muted);padding:6px 4px 0;background:var(--card)}.hero-image figcaption a{color:inherit}</style>
+<meta property="article:published_time" content="2026-12-19">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Measuring AI ROI: Evaluation, Costs, and Real Business Outcomes", "description": "How to measure AI return on investment honestly: outcome metrics, baselines and control groups, a full cost model, a worked ROI example, quality guardrails and how to report results.", "datePublished": "2026-12-19", "dateModified": "2026-12-19", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://blog.getservices.ai/blog/measuring-ai-roi.html"}, "image": ["https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1600&h=840&q=80"], "inLanguage": "en-US", "wordCount": 1123, "keywords": "measuring AI ROI", "author": {"@type": "Organization", "name": "GetServices.ai", "url": "https://getservices.ai/"}, "editor": {"@type": "Person", "name": "Shaheen Arif", "url": "https://blog.getservices.ai/author/shaheen-arif/"}, "publisher": {"@type": "Organization", "name": "GetServices.ai", "url": "https://blog.getservices.ai/"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".gsx-quick"]}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you calculate AI ROI?", "acceptedAnswer": {"@type": "Answer", "text": "Estimate the net benefit attributable to the AI (measured outcome improvement converted to money, minus ongoing costs) and divide it by total cost, including one-time and recurring costs."}}, {"@type": "Question", "name": "What is the best metric for AI ROI?", "acceptedAnswer": {"@type": "Answer", "text": "An outcome tied to the workflow, such as minutes saved per completed case, rework rate or resolution time, measured against a baseline and reported with quality metrics."}}, {"@type": "Question", "name": "Why use a control group for AI ROI?", "acceptedAnswer": {"@type": "Answer", "text": "A control group working over the same period separates the AI's effect from other changes such as seasonality, staffing or process updates."}}, {"@type": "Question", "name": "What costs are often missed in AI business cases?", "acceptedAnswer": {"@type": "Answer", "text": "Human review and correction time, prompt and retrieval maintenance, monitoring, governance and audit work, incident handling and data preparation."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GetServices.ai Blog", "item": "https://blog.getservices.ai/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://blog.getservices.ai/blog/"}, {"@type": "ListItem", "position": 3, "name": "Measuring AI ROI: Evaluation, Costs, and Real Business Outcomes", "item": "https://blog.getservices.ai/blog/measuring-ai-roi.html"}]}</script>
+
+<style id="gsx-css">
+.gsx-quick{border-left:5px solid #0f766e;background:rgba(15,118,110,.08);padding:16px 18px;border-radius:12px;margin:18px 0}
+.gsx-quick h2{margin-top:0!important}
+.gsx-take{border:1px solid rgba(128,128,128,.3);border-radius:12px;padding:12px 18px;margin:18px 0}
+.gsx-disc{font-size:.88rem;opacity:.85;margin:6px 0 14px}
+.gsx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px;margin:18px 0 22px}
+.gsx-card{border:1px solid rgba(128,128,128,.3);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;background:rgba(255,255,255,.04)}
+.gsx-card img{width:100%!important;height:auto!important;aspect-ratio:1/1!important;object-fit:cover;display:block;background:#f3f4f6;border-radius:0!important;margin:0!important}
+.gsx-card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.gsx-card h3{font-size:1rem!important;margin:0!important;line-height:1.3}
+.gsx-card p{font-size:.9rem;margin:0;opacity:.9}
+.gsx-btn{display:inline-block;margin-top:auto;padding:10px 14px;border-radius:999px;background:#0f766e;color:#fff!important;font-weight:700;text-decoration:none!important;text-align:center}
+.gsx-btn:hover{background:#115e59}
+.gsx-cta{text-align:center;margin:22px 0}
+.gsx-fig{margin:20px 0}.gsx-fig img{width:100%!important;height:auto!important;border-radius:14px;display:block}
+.gsx-fig figcaption{font-size:.85rem;opacity:.75;margin-top:6px}
+.gsx-table{overflow-x:auto;margin:16px 0}.gsx-table table{border-collapse:collapse;width:100%;min-width:520px}
+.gsx-table th,.gsx-table td{border:1px solid rgba(128,128,128,.35);padding:9px 10px;text-align:left;vertical-align:top;font-size:.93rem}
+.gsx-table th{background:rgba(15,118,110,.1)}
+.gsx-toc{border:1px solid rgba(128,128,128,.3);border-radius:12px;padding:12px 18px;margin:18px 0}
+.gsx-faq h3{margin-bottom:4px}
+.gsx-hero img{width:100%!important;height:auto!important;aspect-ratio:40/21!important;object-fit:cover;border-radius:14px;display:block}
+.gsx-hero figcaption{font-size:.8rem;opacity:.7;margin-top:6px}
+</style>
+</head><body><header class="bb-header"><div class="bb-header-row"><a class="bb-logo" href="/" aria-label="GetServices.ai Blog home"><span>GetServices.ai Blog</span></a><nav class="bb-nav" aria-label="Main"><a href="/">Home</a><a href="/blog/">Guides</a></nav></div></header><main class="site-shell"><article class="article-card">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">GetServices.ai Blog</a> › <a href="/blog/">Blog</a></nav>
+<p class="fs-back-row"><a class="fs-back" href="/blog/" onclick="if(document.referrer&&document.referrer.indexOf(location.host)>-1&&history.length>1){history.back();return false}"><span aria-hidden="true">&larr;</span> Back</a></p><h1>Measuring AI ROI: Evaluation, Costs, and Real Business Outcomes</h1><p class="byline meta">By the GetServices.ai team · Reviewed by <a href="/author/shaheen-arif/" rel="author" style="color:inherit;text-decoration:underline">Shaheen Arif</a> · <a href="/about">About us</a> · Published <time datetime="2026-12-19">December 19, 2026</time> · 5 min read</p><figure class="gsx-hero hero-image" style="margin:20px 0"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&amp;fit=crop&amp;w=1600&amp;h=840&amp;q=80" alt="Performance analytics charts displayed on a laptop screen" width="1600" height="840" loading="eager" fetchpriority="high" decoding="async" style="object-position:center"><figcaption>Photo: Unsplash</figcaption></figure>
+<div class="gsx-quick"><h2 id="quick-answer">Quick answer</h2><p><strong>Measure AI ROI against a business outcome, not usage. Record a baseline, compare AI-assisted work with a control group or the period before launch, subtract every cost (integration, inference, review time, support and risk controls), and report quality and error rates alongside the financial estimate. ROI equals attributable net benefit divided by total cost.</strong></p></div>
+<nav class="gsx-toc toc" aria-label="On this page"><strong>On this page</strong><ol><li><a href="#why-ai-roi-is-hard-to-measure">Why AI ROI is hard to measure</a></li><li><a href="#choose-outcome-metrics-not-activity-metrics">Choose outcome metrics, not activity metrics</a></li><li><a href="#set-a-baseline-and-a-comparison">Set a baseline and a comparison</a></li><li><a href="#build-the-full-cost-model">Build the full cost model</a></li><li><a href="#a-worked-example">A worked example</a></li><li><a href="#quality-guardrails">Quality guardrails</a></li><li><a href="#report-results-credibly">Report results credibly</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#choosing-which-ai-projects-to-fund">Choosing which AI projects to fund</a></li><li><a href="#strategic-value-that-does-not-fit-the-spreadsheet">Strategic value that does not fit the spreadsheet</a></li><li><a href="#keep-measuring-after-launch">Keep measuring after launch</a></li><li><a href="#faq">Frequently asked questions</a></li></ol></nav>
+<h2 id="why-ai-roi-is-hard-to-measure">Why AI ROI is hard to measure</h2>
+<p>AI tools are easy to adopt and hard to evaluate. Usage numbers climb, people say they feel faster, and the finance team still cannot see the result. Three problems cause most of the confusion: no baseline, benefits that are real but not attributable to the AI, and costs that sit in other budgets, such as the time people spend checking outputs.</p>
+<h2 id="choose-outcome-metrics-not-activity-metrics">Choose outcome metrics, not activity metrics</h2>
+<p>Activity metrics (prompts sent, seats active, drafts generated) show adoption, not value. Pick one or two outcome metrics tied to the workflow:</p>
+<ul>
+<li><strong>Time:</strong> minutes saved per completed request, case or document, measured on finished work.</li>
+<li><strong>Throughput:</strong> cases closed per person per week.</li>
+<li><strong>Quality:</strong> rework rate, error rate, first-contact resolution, audit findings.</li>
+<li><strong>Speed for customers:</strong> time to first response, time to resolution.</li>
+<li><strong>Revenue:</strong> conversion rate, deal cycle time, retention, where the link to the AI step is clear.</li>
+</ul>
+<p>Write down how each metric is calculated and where the data comes from before launch.</p>
+<h2 id="set-a-baseline-and-a-comparison">Set a baseline and a comparison</h2>
+<p>The strongest evidence comes from comparing like with like:</p>
+<ul>
+<li><strong>Before and after:</strong> measure the same team on the same work type before and after launch. Simple, but other changes, such as seasonality or new staff, can distort it.</li>
+<li><strong>Control group:</strong> some teams or users get the tool and others do not yet, over the same period. Much stronger evidence.</li>
+<li><strong>Randomized rollout:</strong> assign cases or users to AI-assisted or standard handling at random. The most reliable when feasible.</li>
+</ul>
+<p>Run the comparison long enough to get past the novelty effect. Early weeks often show either inflated enthusiasm or a learning-curve dip.</p>
+<h2 id="build-the-full-cost-model">Build the full cost model</h2>
+<p>Count everything the AI feature consumes:</p>
+<ul>
+<li><strong>One-time:</strong> design, integration, data preparation, security and privacy review, evaluation and training for users.</li>
+<li><strong>Recurring technology:</strong> model or API usage, hosting, vector databases, monitoring and licences.</li>
+<li><strong>Recurring people:</strong> time spent reviewing and correcting outputs, prompt and retrieval maintenance, support and on-call.</li>
+<li><strong>Risk and control:</strong> governance reviews, audits, incident handling and insurance where relevant.</li>
+</ul>
+<p>Review time is the most often forgotten cost. If an AI draft saves ten minutes of writing but takes six minutes to check carefully, the net saving is four minutes.</p>
+<h2 id="a-worked-example">A worked example</h2>
+<p>A customer support team of 40 agents handles 20,000 email cases a month. An AI assistant drafts replies that agents edit and send. In a four-week control-group trial:</p>
+<ul>
+<li>average handling time fell from 12 minutes to 9 minutes per case, including review,</li>
+<li>rework (cases reopened because the answer was wrong) stayed flat at 4%, and</li>
+<li>customer satisfaction did not change significantly.</li>
+</ul>
+<p>Time saved: 3 minutes × 20,000 cases = 60,000 minutes, or 1,000 hours a month. At a fully loaded cost of $40 an hour, that is $40,000 a month of capacity.</p>
+<p>Costs: $6,000 a month in model and platform fees, $4,000 a month for maintenance and monitoring, and a one-time $60,000 build spread over 24 months ($2,500 a month). Total: $12,500 a month.</p>
+<p>Net benefit: $27,500 a month. ROI: about 220% ($27,500 ÷ $12,500), with the one-time build cost paid back in about two months.</p>
+<p>The caveat matters: saved capacity becomes cash only if it is used, for example by absorbing growth without hiring, reducing overtime or moving people to higher-value work. Say which in the business case. These figures are an illustration of the method, not a benchmark.</p>
+<h2 id="quality-guardrails">Quality guardrails</h2>
+<p>Never report time savings without quality alongside. Track error rates, rework, complaints and compliance findings, and set thresholds that pause the rollout if quality drops. A tool that makes work faster and worse can have a strongly negative real ROI once customer churn or regulatory exposure is counted.</p>
+<h2 id="report-results-credibly">Report results credibly</h2>
+<ul>
+<li>State the baseline, the comparison method and the period.</li>
+<li>Show ranges, not just a single number, and note what could not be measured.</li>
+<li>Separate measured results from projections.</li>
+<li>Include adoption so leaders know whether low impact comes from the tool or from low usage.</li>
+<li>Revisit the numbers after six months, because model prices, usage and quality change.</li>
+</ul>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul>
+<li>Counting hours saved that are never redeployed.</li>
+<li>Ignoring review and correction time.</li>
+<li>Using vendor benchmark claims instead of your own measurements.</li>
+<li>Comparing a motivated pilot team with an average team.</li>
+<li>Reporting adoption as if it were impact.</li>
+</ul>
+<h2 id="choosing-which-ai-projects-to-fund">Choosing which AI projects to fund</h2>
+<p>ROI thinking helps before projects start, not just after. Score candidate use cases on:</p>
+<ul>
+<li>size of the opportunity (volume of work times time or value per item),</li>
+<li>measurability (can you get a clean baseline and outcome metric?),</li>
+<li>feasibility (data available, integration effort, model quality on a quick test),</li>
+<li>risk (consequences of errors, privacy and regulatory exposure),</li>
+<li>time to value.</li>
+</ul>
+<p>High-volume, measurable, low-risk tasks usually rank first. They pay back quickly and build the measurement habits you need for harder projects later.</p>
+<h2 id="strategic-value-that-does-not-fit-the-spreadsheet">Strategic value that does not fit the spreadsheet</h2>
+<p>Some benefits are real but hard to price: faster learning about what AI can do, reusable infrastructure such as evaluation and logging, better data quality, and staff who are confident with new tools. Record them honestly as strategic benefits, separate from the measured ROI, and do not use them to rescue a project whose measured results are poor.</p>
+<h2 id="keep-measuring-after-launch">Keep measuring after launch</h2>
+<p>ROI is not fixed. Model prices tend to fall, usage patterns shift, and quality can drift as data and models change. Put the outcome and cost metrics on a simple dashboard, review it monthly in the first quarter and quarterly after that, and set a trigger for re-evaluation if quality drops or costs rise beyond an agreed level. A project that was worth funding last year may need redesign, and one that was marginal may now be clearly worthwhile.</p>
+<section class="gsx-faq"><h2 id="faq">Frequently asked questions</h2><h3>How do you calculate AI ROI?</h3><p>Estimate the net benefit attributable to the AI (measured outcome improvement converted to money, minus ongoing costs) and divide it by total cost, including one-time and recurring costs.</p><h3>What is the best metric for AI ROI?</h3><p>An outcome tied to the workflow, such as minutes saved per completed case, rework rate or resolution time, measured against a baseline and reported with quality metrics.</p><h3>Why use a control group for AI ROI?</h3><p>A control group working over the same period separates the AI's effect from other changes such as seasonality, staffing or process updates.</p><h3>What costs are often missed in AI business cases?</h3><p>Human review and correction time, prompt and retrieval maintenance, monitoring, governance and audit work, incident handling and data preparation.</p></section>
+<h2 id="references">References and further reading</h2><p>Official and industry resources for checking the details. Requirements vary by sector and jurisdiction, so confirm current guidance with qualified experts.</p><ul>
+<li><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">NIST AI Risk Management Framework</a></li>
+<li><a href="https://www.nist.gov/itl/ai-risk-management-framework/ai-rmf-generative-artificial-intelligence-profile" target="_blank" rel="noopener">NIST AI RMF Generative AI Profile</a></li>
+</ul>
+<p class="gsx-disc">Educational information only; not legal, medical or security certification advice. Examples are illustrative and are not claims about GetServices.ai customers or results.</p>
+<section><h2 id="related-guides">Related guides</h2><ul><li><a href="/blog/enterprise-ai-production.html">Enterprise AI in 2027: From Pilot Projects to Reliable Business Systems</a></li><li><a href="/blog/healthcare-ai-clinical-safety.html">Healthcare AI: Practical Applications, Clinical Safety, and Human Oversight</a></li><li><a href="/blog/gpu-ai-computing.html">GPUs Explained: How Accelerators Power Modern Artificial Intelligence</a></li><li><a href="/blog/gated-genai-delivery-brownfield-systems.html">Gated GenAI delivery on brownfield systems</a></li></ul></section>
+<p class="back"><a href="/blog/">← More guides</a></p></article></main><footer class="fs-footer" style="--fs-accent:#6d28d9;--fs-accent-fg:#fff"><div class="fs-strip"><div class="fs-row"><div class="fs-nl-wrap"><p class="fs-title">Get new picks and deals by email</p><form class="fs-nl" action="https://bostondaily.us/api/subscribe" method="POST" data-fs-newsletter data-w3f><input type="hidden" name="site" value="blog.getservices.ai"><input type="hidden" name="from_name" value="GetServices.ai Blog"><input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true"><label class="fs-sr" for="fs-email">Email address</label><input id="fs-email" type="email" name="email" required autocomplete="email" placeholder="Your email address"><button type="submit">Subscribe</button><label class="fs-consent"><input type="checkbox" name="consent" value="yes" required> I agree to receive emails from GetServices.ai Blog. Unsubscribe anytime.</label></form></div><div class="fs-side"><div class="fs-soc" aria-label="Follow GetServices.ai Blog"><a href="https://www.linkedin.com/company/www-getservices-ai/" target="_blank" rel="noopener noreferrer me" aria-label="GetServices.ai on LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.31-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21H9z"/></svg></a><a href="https://www.facebook.com/profile.php?id=61593811161300" target="_blank" rel="noopener noreferrer me" aria-label="GetServices.ai on Facebook"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V9c0-.6.4-1 1-1z"/></svg></a><a href="https://x.com/getservicesai" target="_blank" rel="noopener noreferrer me" aria-label="GetServices.ai on X"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M4 4h4.6l3.8 5.3L17 4h2.6l-6 7 6.6 9h-4.6l-4.1-5.6L6.6 20H4l6.4-7.4z"/></svg></a><a href="https://www.instagram.com/getservices.ai/" target="_blank" rel="noopener noreferrer me" aria-label="GetServices.ai on Instagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg></a><a href="https://www.youtube.com/@Agent4Business" target="_blank" rel="noopener noreferrer me" aria-label="GetServices.ai on YouTube"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5a2.7 2.7 0 0 0-1.9 1.9C2 8.9 2 12 2 12s0 3.1.4 4.8a2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9c.4-1.7.4-4.8.4-4.8s0-3.1-.4-4.8zM10 15.2V8.8l5.2 3.2z"/></svg></a></div><p class="fs-contact"><a href="mailto:agents@getservices.ai">agents@getservices.ai</a><a href="tel:+13137291534">313-729-1534</a></p></div></div></div><p class="fs-disclosure">Affiliate disclosure: some links on this site are affiliate links. If you buy through them, we may earn a commission at no extra cost to you.</p></footer><script id="w3f-handler">(function(){function msg(f){var m=f.querySelector(".w3f-msg");if(!m){m=document.createElement("p");m.className="w3f-msg";m.setAttribute("role","status");m.style.cssText="flex-basis:100%;width:100%;margin:8px 0 0;font-size:14px;line-height:1.4";f.appendChild(m);}return m}document.addEventListener("submit",function(e){var f=e.target;if(!f||!f.matches||!f.matches("form[data-w3f]"))return;e.preventDefault();e.stopImmediatePropagation();var m=msg(f),b=f.querySelector("button[type=submit],button:not([type]),input[type=submit]");if(b)b.disabled=true;m.textContent="Sending…";fetch(f.action,{method:"POST",headers:{Accept:"application/json"},body:new FormData(f)}).then(function(r){return r.json().catch(function(){return{success:r.ok}})}).then(function(d){if(!d||!d.success)throw 0;m.textContent="Thanks! You are subscribed.";f.reset();}).catch(function(){m.textContent="Sorry, that did not go through. Please try again or email agents@getservices.ai."}).then(function(){if(b)b.disabled=false})},true);})();</script></body></html>
