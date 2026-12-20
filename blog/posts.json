@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-20",
+  "description": "Understand AI hacking: prompt injection, data poisoning, model theft, unsafe AI agents, privacy leaks and practical defenses for enterprise AI systems, mapped to OWASP and NIST.",
+  "file": "ai-hacking-llm-security-defense.html",
+  "keyword": "AI hacking",
+  "title": "AI Hacking Guide: Prompt Injection, LLM Security and Defense"
+ },
+ {
   "date": "2026-12-19",
   "description": "Why most enterprise AI pilots stall, and how to turn one into a reliable production system: picking the first workflow, deployment gates, permissions, evaluation and run costs.",
   "file": "enterprise-ai-production.html",
