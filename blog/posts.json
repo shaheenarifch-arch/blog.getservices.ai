@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-20",
+  "description": "How prompt injection threatens LLMs, AI agents and enterprise RAG, and how to defend them with trust boundaries, tool gateways, Zero Trust and red teaming.",
+  "file": "prompt-injection-ai-cybersecurity.html",
+  "keyword": "prompt injection and AI cybersecurity",
+  "title": "Prompt Injection and AI Cybersecurity 2027: Enterprise Guide"
+ },
+ {
+  "date": "2026-12-20",
   "description": "How AI helps medical billing and coding: ICD-10 and CPT coding assistance, claim scrubbing, denial management, prior authorization, HIPAA safeguards and ROI.",
   "file": "ai-medical-billing-coding.html",
   "keyword": "AI in medical billing and coding",
