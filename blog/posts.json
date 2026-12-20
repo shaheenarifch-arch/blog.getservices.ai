@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-20",
+  "description": "How to build enterprise RAG: a 9-layer architecture, ingestion, chunking, embeddings, vector databases, hybrid search, Graph RAG, security, evaluation and costs.",
+  "file": "enterprise-rag-architecture.html",
+  "keyword": "enterprise RAG architecture",
+  "title": "Enterprise RAG Architecture Guide 2027: Vector DBs and Security"
+ },
+ {
+  "date": "2026-12-20",
   "description": "How to plan enterprise GPU infrastructure: NVIDIA GPU families, LLM memory math, multi-GPU design, cloud vs on-prem, TCO examples, security and a roadmap.",
   "file": "gpu-infrastructure-enterprise-ai.html",
   "keyword": "GPU infrastructure for enterprise AI",
