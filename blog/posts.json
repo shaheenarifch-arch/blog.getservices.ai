@@ -1,174 +1,244 @@
 [
-  {
-    "date": "2026-12-11",
-    "description": "How to bring coding agents into legacy enterprise systems safely: read-only exploration, context packs, plan gates, review before merge and embedded field engineers.",
-    "file": "gated-genai-delivery-brownfield-systems.html",
-    "keyword": "gated GenAI delivery brownfield systems",
-    "title": "Gated GenAI Delivery on Brownfield Systems (Partner Guide)"
-  },
-  {
-    "date": "2026-12-11",
-    "description": "A draft-only AI workflow for small service businesses: classify enquiries, flag missing details, prevent duplicate replies and keep a person approving every reply.",
-    "file": "ai-triage-enquiries-small-service-business.html",
-    "keyword": "AI enquiry triage small service business",
-    "title": "AI Enquiry Triage for Small Service Businesses (Partner Guide)"
-  },
-  {
-    "keyword": "human-centered AI in healthcare",
-    "title": "Human-Centered AI in Healthcare: Put AI Behind the Scenes",
-    "description": "A practical guide to human-centered AI in healthcare: where AI belongs, how to give nurses and doctors time back, guardrails, and how to measure success.",
-    "file": "human-centered-ai-in-healthcare.html",
-    "date": "2026-12-07"
-  },
-  {
-    "keyword": "automated lead research workflow",
-    "title": "Automated Lead Research Workflow With AI Agents (2026 Guide)",
-    "description": "A step-by-step, tool-agnostic guide to building an automated lead research workflow with AI agents: ICP tests, dedupe, fit scoring, enrichment, verification and CRM sync.",
-    "file": "automated-lead-research-workflow-ai-agents.html",
-    "date": "2026-12-01"
-  },
-  {
-    "keyword": "best AI voice recorder",
-    "title": "Best AI Voice Recorder for Meetings: Christmas & New Year 2026",
-    "description": "Best AI voice recorder picks for small business meetings this Christmas & New Year 2026: AI note takers vs classic recorders, plus consent and privacy tips.",
-    "file": "best-ai-voice-recorders-small-business-cyber-monday-2026.html",
-    "date": "2026-11-30"
-  },
-  {
-    "keyword": "AI receptionist for small business",
-    "title": "AI Receptionist for Small Business: 2026 Guide to 24/7 Calls",
-    "description": "What an AI receptionist does, real costs vs a human, which businesses benefit most, setup steps, compliance checks and how to choose the right AI voice agent.",
-    "file": "ai-receptionist-for-small-business.html",
-    "date": "2026-11-25"
-  },
-  {
-    "keyword": "best AI tools for small business compliance",
-    "title": "Choosing the Best AI Tools for Small Business Compliance",
-    "description": "Compare regulatory coverage, automation, and security features to find the best AI tools for small business compliance before you commit to a vendor.",
-    "file": "best-ai-tools-for-small-business-compliance.html",
-    "date": "2026-10-31",
-    "archetype": "buying_guide",
-    "archetype_confidence": 0.55,
-    "risk_level": "low",
-    "requires_human_review": false,
-    "google_quality_passed": false,
-    "eeat_score": 91,
-    "seo_aeo_score": 6.52
-  },
-  {
-    "keyword": "AI service marketplace explained: complete guide for small businesses",
-    "title": "AI Service Marketplace Explained: Guide for Small Businesses",
-    "description": "AI service marketplace explained: complete guide for small businesses to compare vendors, pricing, and compliance before choosing an AI tool.",
-    "file": "ai-service-marketplace-explained-complete-guide-for-small-businesses.html",
-    "date": "2026-10-31",
-    "archetype": "authority_guide",
-    "archetype_confidence": 0.97,
-    "risk_level": "low",
-    "requires_human_review": false,
-    "google_quality_passed": true,
-    "eeat_score": 100,
-    "seo_aeo_score": 9.69
-  },
-  {
-    "keyword": "answer engine optimization (AEO)",
-    "title": "Answer Engine Optimization (AEO): The Complete Guide for Small Business Owners",
-    "description": "Learn what answer engine optimization (AEO) is and how to prepare your website to be cited by AI search tools and voice assistants.",
-    "file": "answer-engine-optimization-aeo-the-complete-guide-for-small-.html",
-    "date": "2026-11-10"
-  },
-  {
-    "keyword": "executive AI",
-    "title": "Executive AI: A Decision-Maker's Playbook for Leading with Artificial Intelligence",
-    "description": "A premium guide for US business owners and marketers on leading AI adoption strategically, with a 5-step framework and governance checklist.",
-    "file": "executive-ai-a-decision-maker-s-playbook-for-leading-with-ar.html",
-    "date": "2026-11-10"
-  },
-  {
-    "keyword": "AI agents for small businesses",
-    "title": "AI Agents for Small Businesses: A Practical Authority Guide",
-    "description": "A practical, no-hype guide to AI agents for small businesses: what they do, where they pay off, and how to roll them out safely.",
-    "file": "ai-agents-for-small-businesses-a-practical-authority-guide.html",
-    "date": "2026-11-10"
-  },
-  {
-    "keyword": "building a website with AI",
-    "title": "The Small Business Guide to Building a Website with AI",
-    "description": "A practical, no-fluff guide for US small business owners on building a website with AI — steps, checklists, and pitfalls to avoid.",
-    "file": "the-small-business-guide-to-building-a-website-with-ai.html",
-    "date": "2026-11-10"
-  },
-  {
-    "keyword": "best AI books for business owners",
-    "title": "Best AI Books for Business Owners: Christmas & New Year 2026",
-    "description": "Christmas & New Year 2026 guide to the best AI books for business owners from Amazon best sellers: titles on working with AI, company change, jobs and the bigger picture.",
-    "file": "best-ai-books-for-business-owners-cyber-monday.html",
-    "date": "2026-11-30",
-    "archetype": "best_products",
-    "google_quality_passed": true,
-    "eeat_score": 100,
-    "seo_aeo_score": 10.0
-  },
-  {
-    "keyword": "getting cited by AI assistants",
-    "title": "How to Get Your Business Cited by AI Assistants: A Practical Guide",
-    "description": "Learn how AI assistants like ChatGPT and Perplexity choose what to cite, and the steps small businesses can take to earn those citations.",
-    "file": "how-to-get-your-business-cited-by-ai-assistants-a-practical-.html",
-    "date": "2026-12-05"
-  },
-  {
-    "keyword": "multi-model AI routing",
-    "title": "Multi-Model AI Routing: The Executive's Guide to Smarter AI Decisions",
-    "description": "A premium, practical guide to multi-model AI routing for US small business owners and marketers who want better AI results without overspending.",
-    "file": "multi-model-ai-routing-the-executive-s-guide-to-smarter-ai-d.html",
-    "date": "2026-12-05"
-  },
-  {
-    "keyword": "AI app building for small businesses",
-    "title": "The Small Business Owner's Guide to Building AI Apps (Without Writing a Single Line of Code)",
-    "description": "A practical guide for small business owners on building AI-powered apps—what to build, how to start, and mistakes to avoid.",
-    "file": "the-small-business-owner-s-guide-to-building-ai-apps-without.html",
-    "date": "2026-12-05"
-  },
-  {
-    "keyword": "AI chatbot cost",
-    "title": "AI Chatbot Cost for Small Business: 2026 Pricing Guide",
-    "description": "AI chatbot cost for small businesses in 2026: prices from Intercom, Tidio, Botpress, OpenAI and Claude, hidden costs, a worked monthly example and ROI math.",
-    "file": "ai-chatbot-cost-small-business.html",
-    "date": "2026-12-07"
-  },
-  {
-    "keyword": "AI for strategic decisions",
-    "title": "AI for Strategic Decisions: A Practical Guide for Small Business Leaders",
-    "description": "A practical executive guide to using AI for strategic decisions: a repeatable workflow, pressure-testing methods, data guardrails, questions to ask first.",
-    "file": "ai-for-strategic-decisions-a-practical-guide-for-small-busin.html",
-    "date": "2026-12-11"
-  },
-  {
-    "keyword": "business automation with AI",
-    "title": "Business Automation with AI: A Practical Guide for US Small Businesses",
-    "description": "A practical guide to AI business automation for US small business owners: audit processes, pick first workflows, protect data, and measure results.",
-    "file": "business-automation-with-ai-a-practical-guide-for-us-small-b.html",
-    "date": "2026-12-11"
-  },
-  {
-    "keyword": "launching a product with AI",
-    "title": "How to Launch a Product with AI: A Practical Guide for Small Teams",
-    "description": "A practical guide to launching a product with AI: define the promise, map the job, test for trust, and plan a launch small teams can actually run.",
-    "file": "how-to-launch-a-product-with-ai-a-practical-guide-for-small-.html",
-    "date": "2026-12-11"
-  },
-  {
-    "keyword": "how small businesses can use ai chatbots for customer service",
-    "title": "How Small Businesses Can Use AI Chatbots for Customer Service",
-    "description": "Learn how small businesses can use ai chatbots for customer service, plus common problems, fixes, quick checks, and when to stop and contact your vendor.",
-    "file": "how-small-businesses-can-use-ai-chatbots-for-customer-service.html",
-    "date": "2026-12-19",
-    "archetype": "problem_solution",
-    "archetype_confidence": 0.57,
-    "risk_level": "low",
-    "requires_human_review": false,
-    "google_quality_passed": true,
-    "eeat_score": 100,
-    "seo_aeo_score": 7.88
-  }
+ {
+  "date": "2026-12-19",
+  "description": "Why most enterprise AI pilots stall, and how to turn one into a reliable production system: picking the first workflow, deployment gates, permissions, evaluation and run costs.",
+  "file": "enterprise-ai-production.html",
+  "keyword": "enterprise AI production",
+  "title": "Enterprise AI in 2027: From Pilot Projects to Reliable Business Systems"
+ },
+ {
+  "date": "2026-12-19",
+  "description": "Where AI helps in healthcare today, where it needs clinical validation, and how to keep it safe: risk tiers, summarization pitfalls, HIPAA questions, monitoring and human oversight.",
+  "file": "healthcare-ai-clinical-safety.html",
+  "keyword": "healthcare AI clinical safety",
+  "title": "Healthcare AI: Practical Applications, Clinical Safety, and Human Oversight"
+ },
+ {
+  "date": "2026-12-19",
+  "description": "A plain-English guide to GPUs and AI: why parallel math matters, why memory and bandwidth often limit large models, training vs inference, and how to measure before you buy capacity.",
+  "file": "gpu-ai-computing.html",
+  "keyword": "GPUs for AI explained",
+  "title": "GPUs Explained: How Accelerators Power Modern Artificial Intelligence"
+ },
+ {
+  "date": "2026-12-19",
+  "description": "The difference between PHI and PII, with examples, and how to handle each in AI workflows: data classification, minimum necessary, de-identification, vendors, logs and vector stores.",
+  "file": "phi-vs-pii-ai.html",
+  "keyword": "PHI vs PII in AI",
+  "title": "PHI vs PII: What Organizations Must Protect in AI Workflows"
+ },
+ {
+  "date": "2026-12-19",
+  "description": "How to build a RAG system that respects permissions and privacy: ingestion, chunking, access-filtered retrieval, citations, groundedness testing, retention and common failure modes.",
+  "file": "privacy-first-rag.html",
+  "keyword": "privacy-first RAG",
+  "title": "Building Privacy-First Retrieval-Augmented Generation Systems"
+ },
+ {
+  "date": "2026-12-19",
+  "description": "How to design AI agents that are reliable in production: orchestration vs autonomy, tool permissions, state, idempotency, budgets, approval checkpoints and a ServiceNow incident example.",
+  "file": "ai-agents-orchestration.html",
+  "keyword": "AI agents orchestration",
+  "title": "AI Agents and Orchestration: Designing Reliable Multi-Step Automation"
+ },
+ {
+  "date": "2026-12-19",
+  "description": "A practical AI governance guide: the NIST AI RMF functions, a use-case inventory, risk tiers, deployment gates, roles and accountability, and how to keep governance from becoming paperwork.",
+  "file": "ai-governance-controls.html",
+  "keyword": "AI governance risk assessment",
+  "title": "AI Governance: Risk Assessments, Controls, and Accountability"
+ },
+ {
+  "date": "2026-12-19",
+  "description": "How to choose between managed AI APIs, rented cloud GPUs, on-premises accelerators and hybrid setups: utilization math, data locality, latency, total cost of ownership and staffing.",
+  "file": "ai-infrastructure-cloud-gpu.html",
+  "keyword": "AI infrastructure cloud vs on-premises",
+  "title": "Choosing AI Infrastructure: Cloud GPUs, On-Premises, and Hybrid"
+ },
+ {
+  "date": "2026-12-19",
+  "description": "How prompt injection and data leakage happen in LLM apps, and layered defenses that work: trust boundaries, least-privilege tools, execution-time authorization, output handling and red-team testing.",
+  "file": "llm-security-prompt-injection.html",
+  "keyword": "LLM prompt injection security",
+  "title": "Securing LLM Applications Against Prompt Injection and Data Leakage"
+ },
+ {
+  "date": "2026-12-19",
+  "description": "How to measure AI return on investment honestly: outcome metrics, baselines and control groups, a full cost model, a worked ROI example, quality guardrails and how to report results.",
+  "file": "measuring-ai-roi.html",
+  "keyword": "measuring AI ROI",
+  "title": "Measuring AI ROI: Evaluation, Costs, and Real Business Outcomes"
+ },
+ {
+  "date": "2026-12-11",
+  "description": "How to bring coding agents into legacy enterprise systems safely: read-only exploration, context packs, plan gates, review before merge and embedded field engineers.",
+  "file": "gated-genai-delivery-brownfield-systems.html",
+  "keyword": "gated GenAI delivery brownfield systems",
+  "title": "Gated GenAI Delivery on Brownfield Systems (Partner Guide)"
+ },
+ {
+  "date": "2026-12-11",
+  "description": "A draft-only AI workflow for small service businesses: classify enquiries, flag missing details, prevent duplicate replies and keep a person approving every reply.",
+  "file": "ai-triage-enquiries-small-service-business.html",
+  "keyword": "AI enquiry triage small service business",
+  "title": "AI Enquiry Triage for Small Service Businesses (Partner Guide)"
+ },
+ {
+  "keyword": "human-centered AI in healthcare",
+  "title": "Human-Centered AI in Healthcare: Put AI Behind the Scenes",
+  "description": "A practical guide to human-centered AI in healthcare: where AI belongs, how to give nurses and doctors time back, guardrails, and how to measure success.",
+  "file": "human-centered-ai-in-healthcare.html",
+  "date": "2026-12-07"
+ },
+ {
+  "keyword": "automated lead research workflow",
+  "title": "Automated Lead Research Workflow With AI Agents (2026 Guide)",
+  "description": "A step-by-step, tool-agnostic guide to building an automated lead research workflow with AI agents: ICP tests, dedupe, fit scoring, enrichment, verification and CRM sync.",
+  "file": "automated-lead-research-workflow-ai-agents.html",
+  "date": "2026-12-01"
+ },
+ {
+  "keyword": "best AI voice recorder",
+  "title": "Best AI Voice Recorder for Meetings: Christmas & New Year 2026",
+  "description": "Best AI voice recorder picks for small business meetings this Christmas & New Year 2026: AI note takers vs classic recorders, plus consent and privacy tips.",
+  "file": "best-ai-voice-recorders-small-business-cyber-monday-2026.html",
+  "date": "2026-11-30"
+ },
+ {
+  "keyword": "AI receptionist for small business",
+  "title": "AI Receptionist for Small Business: 2026 Guide to 24/7 Calls",
+  "description": "What an AI receptionist does, real costs vs a human, which businesses benefit most, setup steps, compliance checks and how to choose the right AI voice agent.",
+  "file": "ai-receptionist-for-small-business.html",
+  "date": "2026-11-25"
+ },
+ {
+  "keyword": "best AI tools for small business compliance",
+  "title": "Choosing the Best AI Tools for Small Business Compliance",
+  "description": "Compare regulatory coverage, automation, and security features to find the best AI tools for small business compliance before you commit to a vendor.",
+  "file": "best-ai-tools-for-small-business-compliance.html",
+  "date": "2026-10-31",
+  "archetype": "buying_guide",
+  "archetype_confidence": 0.55,
+  "risk_level": "low",
+  "requires_human_review": false,
+  "google_quality_passed": false,
+  "eeat_score": 91,
+  "seo_aeo_score": 6.52
+ },
+ {
+  "keyword": "AI service marketplace explained: complete guide for small businesses",
+  "title": "AI Service Marketplace Explained: Guide for Small Businesses",
+  "description": "AI service marketplace explained: complete guide for small businesses to compare vendors, pricing, and compliance before choosing an AI tool.",
+  "file": "ai-service-marketplace-explained-complete-guide-for-small-businesses.html",
+  "date": "2026-10-31",
+  "archetype": "authority_guide",
+  "archetype_confidence": 0.97,
+  "risk_level": "low",
+  "requires_human_review": false,
+  "google_quality_passed": true,
+  "eeat_score": 100,
+  "seo_aeo_score": 9.69
+ },
+ {
+  "keyword": "answer engine optimization (AEO)",
+  "title": "Answer Engine Optimization (AEO): The Complete Guide for Small Business Owners",
+  "description": "Learn what answer engine optimization (AEO) is and how to prepare your website to be cited by AI search tools and voice assistants.",
+  "file": "answer-engine-optimization-aeo-the-complete-guide-for-small-.html",
+  "date": "2026-11-10"
+ },
+ {
+  "keyword": "executive AI",
+  "title": "Executive AI: A Decision-Maker's Playbook for Leading with Artificial Intelligence",
+  "description": "A premium guide for US business owners and marketers on leading AI adoption strategically, with a 5-step framework and governance checklist.",
+  "file": "executive-ai-a-decision-maker-s-playbook-for-leading-with-ar.html",
+  "date": "2026-11-10"
+ },
+ {
+  "keyword": "AI agents for small businesses",
+  "title": "AI Agents for Small Businesses: A Practical Authority Guide",
+  "description": "A practical, no-hype guide to AI agents for small businesses: what they do, where they pay off, and how to roll them out safely.",
+  "file": "ai-agents-for-small-businesses-a-practical-authority-guide.html",
+  "date": "2026-11-10"
+ },
+ {
+  "keyword": "building a website with AI",
+  "title": "The Small Business Guide to Building a Website with AI",
+  "description": "A practical, no-fluff guide for US small business owners on building a website with AI — steps, checklists, and pitfalls to avoid.",
+  "file": "the-small-business-guide-to-building-a-website-with-ai.html",
+  "date": "2026-11-10"
+ },
+ {
+  "keyword": "best AI books for business owners",
+  "title": "Best AI Books for Business Owners: Christmas & New Year 2026",
+  "description": "Christmas & New Year 2026 guide to the best AI books for business owners from Amazon best sellers: titles on working with AI, company change, jobs and the bigger picture.",
+  "file": "best-ai-books-for-business-owners-cyber-monday.html",
+  "date": "2026-11-30",
+  "archetype": "best_products",
+  "google_quality_passed": true,
+  "eeat_score": 100,
+  "seo_aeo_score": 10.0
+ },
+ {
+  "keyword": "getting cited by AI assistants",
+  "title": "How to Get Your Business Cited by AI Assistants: A Practical Guide",
+  "description": "Learn how AI assistants like ChatGPT and Perplexity choose what to cite, and the steps small businesses can take to earn those citations.",
+  "file": "how-to-get-your-business-cited-by-ai-assistants-a-practical-.html",
+  "date": "2026-12-05"
+ },
+ {
+  "keyword": "multi-model AI routing",
+  "title": "Multi-Model AI Routing: The Executive's Guide to Smarter AI Decisions",
+  "description": "A premium, practical guide to multi-model AI routing for US small business owners and marketers who want better AI results without overspending.",
+  "file": "multi-model-ai-routing-the-executive-s-guide-to-smarter-ai-d.html",
+  "date": "2026-12-05"
+ },
+ {
+  "keyword": "AI app building for small businesses",
+  "title": "The Small Business Owner's Guide to Building AI Apps (Without Writing a Single Line of Code)",
+  "description": "A practical guide for small business owners on building AI-powered apps—what to build, how to start, and mistakes to avoid.",
+  "file": "the-small-business-owner-s-guide-to-building-ai-apps-without.html",
+  "date": "2026-12-05"
+ },
+ {
+  "keyword": "AI chatbot cost",
+  "title": "AI Chatbot Cost for Small Business: 2026 Pricing Guide",
+  "description": "AI chatbot cost for small businesses in 2026: prices from Intercom, Tidio, Botpress, OpenAI and Claude, hidden costs, a worked monthly example and ROI math.",
+  "file": "ai-chatbot-cost-small-business.html",
+  "date": "2026-12-07"
+ },
+ {
+  "keyword": "AI for strategic decisions",
+  "title": "AI for Strategic Decisions: A Practical Guide for Small Business Leaders",
+  "description": "A practical executive guide to using AI for strategic decisions: a repeatable workflow, pressure-testing methods, data guardrails, questions to ask first.",
+  "file": "ai-for-strategic-decisions-a-practical-guide-for-small-busin.html",
+  "date": "2026-12-11"
+ },
+ {
+  "keyword": "business automation with AI",
+  "title": "Business Automation with AI: A Practical Guide for US Small Businesses",
+  "description": "A practical guide to AI business automation for US small business owners: audit processes, pick first workflows, protect data, and measure results.",
+  "file": "business-automation-with-ai-a-practical-guide-for-us-small-b.html",
+  "date": "2026-12-11"
+ },
+ {
+  "keyword": "launching a product with AI",
+  "title": "How to Launch a Product with AI: A Practical Guide for Small Teams",
+  "description": "A practical guide to launching a product with AI: define the promise, map the job, test for trust, and plan a launch small teams can actually run.",
+  "file": "how-to-launch-a-product-with-ai-a-practical-guide-for-small-.html",
+  "date": "2026-12-11"
+ },
+ {
+  "keyword": "how small businesses can use ai chatbots for customer service",
+  "title": "How Small Businesses Can Use AI Chatbots for Customer Service",
+  "description": "Learn how small businesses can use ai chatbots for customer service, plus common problems, fixes, quick checks, and when to stop and contact your vendor.",
+  "file": "how-small-businesses-can-use-ai-chatbots-for-customer-service.html",
+  "date": "2026-12-19",
+  "archetype": "problem_solution",
+  "archetype_confidence": 0.57,
+  "risk_level": "low",
+  "requires_human_review": false,
+  "google_quality_passed": true,
+  "eeat_score": 100,
+  "seo_aeo_score": 7.88
+ }
 ]
