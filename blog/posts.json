@@ -1,7 +1,7 @@
 [
  {
   "date": "2026-12-20",
-  "description": "How to plan enterprise GPU infrastructure: NVIDIA GPU families, LLM memory math, multi-GPU design, cloud vs on-prem, cost and TCO examples, security and a roadmap.",
+  "description": "How to plan enterprise GPU infrastructure: NVIDIA GPU families, LLM memory math, multi-GPU design, cloud vs on-prem, TCO examples, security and a roadmap.",
   "file": "gpu-infrastructure-enterprise-ai.html",
   "keyword": "GPU infrastructure for enterprise AI",
   "title": "GPU Infrastructure for Enterprise AI 2027: GPUs, Costs, Design"
