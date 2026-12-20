@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-20",
+  "description": "How to integrate ServiceNow with agentic AI: native vs external AI, a 7-layer architecture, incident, catalog, change and CMDB use cases, Table API security and ROI.",
+  "file": "servicenow-agentic-ai-integration.html",
+  "keyword": "ServiceNow agentic AI integration",
+  "title": "ServiceNow Agentic AI Integration Guide 2027: ITSM and CMDB"
+ },
+ {
+  "date": "2026-12-20",
   "description": "How prompt injection threatens LLMs, AI agents and enterprise RAG, and how to defend them with trust boundaries, tool gateways, Zero Trust and red teaming.",
   "file": "prompt-injection-ai-cybersecurity.html",
   "keyword": "prompt injection and AI cybersecurity",
