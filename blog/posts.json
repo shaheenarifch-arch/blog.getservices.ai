@@ -1,6 +1,69 @@
 [
  {
   "date": "2026-12-20",
+  "description": "How healthcare organizations build AI governance: committees, risk tiers, HIPAA, FDA, NIST AI RMF, ISO 42001, validation, bias, agents and a roadmap.",
+  "file": "ai-governance-healthcare.html",
+  "keyword": "AI governance in healthcare",
+  "title": "AI Governance in Healthcare 2027: HIPAA, Safety and Compliance"
+ },
+ {
+  "date": "2026-12-20",
+  "description": "How to build enterprise RAG: a 9-layer architecture, ingestion, chunking, embeddings, vector databases, hybrid search, Graph RAG, security and evaluation.",
+  "file": "enterprise-rag-architecture.html",
+  "keyword": "enterprise RAG architecture",
+  "title": "Enterprise RAG Architecture Guide 2027: Vector DBs and Security"
+ },
+ {
+  "date": "2026-12-20",
+  "description": "How to plan enterprise GPU infrastructure: NVIDIA GPU families, LLM memory math, multi-GPU design, cloud vs on-prem, TCO examples, security and a roadmap.",
+  "file": "gpu-infrastructure-enterprise-ai.html",
+  "keyword": "GPU infrastructure for enterprise AI",
+  "title": "GPU Infrastructure for Enterprise AI 2027: GPUs, Costs, Design"
+ },
+ {
+  "date": "2026-12-20",
+  "description": "How to integrate ServiceNow with agentic AI: native vs external AI, a 7-layer architecture, incident, catalog, change and CMDB use cases, API security and ROI.",
+  "file": "servicenow-agentic-ai-integration.html",
+  "keyword": "ServiceNow agentic AI integration",
+  "title": "ServiceNow Agentic AI Integration Guide 2027: ITSM and CMDB"
+ },
+ {
+  "date": "2026-12-20",
+  "description": "How prompt injection threatens LLMs, AI agents and enterprise RAG, and how to defend them with trust boundaries, tool gateways, Zero Trust and red teaming.",
+  "file": "prompt-injection-ai-cybersecurity.html",
+  "keyword": "prompt injection and AI cybersecurity",
+  "title": "Prompt Injection and AI Cybersecurity 2027: Enterprise Guide"
+ },
+ {
+  "date": "2026-12-20",
+  "description": "How AI helps medical billing and coding: ICD-10 and CPT coding assistance, claim scrubbing, denial management, prior authorization, HIPAA safeguards and ROI.",
+  "file": "ai-medical-billing-coding.html",
+  "keyword": "AI in medical billing and coding",
+  "title": "AI in Medical Billing and Coding 2027: RCM, ICD-10, CPT, Claims"
+ },
+ {
+  "date": "2026-12-20",
+  "description": "How to deploy private LLMs: hosting options, an eight-layer architecture, GPU sizing and memory math, vLLM serving, security, RAG, HIPAA and a worked cost model.",
+  "file": "private-llm-deployment.html",
+  "keyword": "private LLM deployment",
+  "title": "Private LLM Deployment Guide 2027: GPUs, Security, RAG, Costs"
+ },
+ {
+  "date": "2026-12-20",
+  "description": "How to protect PHI when using generative AI, private LLMs and RAG in healthcare: HIPAA rules, BAAs, de-identification, secure architecture and a rollout roadmap.",
+  "file": "hipaa-phi-generative-ai.html",
+  "keyword": "HIPAA and generative AI",
+  "title": "HIPAA and Generative AI 2027: Protecting PHI in Healthcare AI"
+ },
+ {
+  "date": "2026-12-20",
+  "description": "How to build secure agentic AI: a seven-layer architecture, multi-agent orchestration, tool security, human approvals, evaluation, costs and a 12-month roadmap.",
+  "file": "agentic-ai-architecture.html",
+  "keyword": "agentic AI architecture",
+  "title": "Agentic AI Architecture Guide 2027: Enterprise AI Agents"
+ },
+ {
+  "date": "2026-12-20",
   "description": "How to prepare your enterprise for AI in 2027: readiness assessment, secure architecture, data, agentic workflows, governance and a 12-month roadmap.",
   "file": "ai-ready-enterprise-2027.html",
   "keyword": "AI-ready enterprise",
