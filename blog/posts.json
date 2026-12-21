@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-20",
+  "description": "What agentic AI is and how businesses can use it: AI agents vs chatbots, healthcare and ServiceNow use cases, security risks, costs, ROI and an 8-phase roadmap.",
+  "file": "agentic-ai-for-business-2027.html",
+  "keyword": "agentic AI for business",
+  "title": "Agentic AI for Business 2027: Use Cases, Costs, ROI and Risks"
+ },
+ {
+  "date": "2026-12-20",
   "description": "How healthcare organizations build AI governance: committees, risk tiers, HIPAA, FDA, NIST AI RMF, ISO 42001, validation, bias, agents and a roadmap.",
   "file": "ai-governance-healthcare.html",
   "keyword": "AI governance in healthcare",
