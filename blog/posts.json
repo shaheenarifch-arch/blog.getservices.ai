@@ -1,5 +1,54 @@
 [
  {
+  "date": "2026-12-22",
+  "description": "A worked test for finance teams: check whether a USDC bridge quote covers an invoice by using the minimum output, not the headline estimate.",
+  "file": "usdc-bridge-quote-invoice-check-claude.html",
+  "keyword": "USDC bridge quote invoice check",
+  "title": "Can Claude Spot a USDC Quote That Falls Short? (Partner Guide)"
+ },
+ {
+  "date": "2026-12-22",
+  "description": "How small businesses can use AI and SEO automation for keywords, content, technical checks and local search, and why human review still matters.",
+  "file": "ai-seo-automation-small-business-visibility.html",
+  "keyword": "SEO automation for small business",
+  "title": "AI and SEO Automation for Small Businesses (Partner Guide)"
+ },
+ {
+  "date": "2026-12-22",
+  "description": "A practical guide to AI automation for small businesses, from lead capture and CRM to scheduling and support, with a 30-day roadmap.",
+  "file": "lead-capture-to-customer-support-ai-automation.html",
+  "keyword": "AI automation guide for small businesses",
+  "title": "Lead Capture to Support: AI Automation Guide (Partner Guide)"
+ },
+ {
+  "date": "2026-12-22",
+  "description": "A 12-run spreadsheet test for how often AI answers name your business or link to your site, without double counting or hiding failed runs.",
+  "file": "ai-answer-citation-test-mentions-links.html",
+  "keyword": "AI answer citation test",
+  "title": "How Often Does AI Cite Your Business? 12-Run Test (Partner)"
+ },
+ {
+  "date": "2026-12-22",
+  "description": "Six steps for adding an AI feature to the systems your team already runs: decision, process map, surface, permissions, checkpoints and testing.",
+  "file": "connect-ai-feature-existing-systems-six-steps.html",
+  "keyword": "AI integration with existing systems",
+  "title": "Connect AI to Your Existing Systems: 6 Steps (Partner Guide)"
+ },
+ {
+  "date": "2026-12-22",
+  "description": "A two-ticket sandbox test for restarting an AI support queue after a person has replied, so stale drafts are retired and open questions stay.",
+  "file": "restart-ai-support-queue-after-human-reply.html",
+  "keyword": "restart AI support queue",
+  "title": "Restart an AI Support Queue After a Human Reply (Partner)"
+ },
+ {
+  "date": "2026-12-22",
+  "description": "Build an inbound lead qualification workflow with AI agents and webhooks: signed endpoint, JSON schema, scoring table, CRM update and review.",
+  "file": "automated-inbound-lead-qualification-ai-webhooks.html",
+  "keyword": "automated inbound lead qualification",
+  "title": "Automated Lead Qualification With AI and Webhooks (Partner)"
+ },
+ {
   "date": "2026-12-21",
   "description": "Discover why MCP is different from REST APIs, how MCP servers work, and how MCP-to-REST gateways connect AI agents with enterprise applications.",
   "file": "mcp-vs-rest-api-ai-integration-gateway.html",
