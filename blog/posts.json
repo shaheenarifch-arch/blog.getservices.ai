@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-21",
+  "description": "Discover why MCP is different from REST APIs, how MCP servers work, and how MCP-to-REST gateways connect AI agents with enterprise applications.",
+  "file": "mcp-vs-rest-api-ai-integration-gateway.html",
+  "keyword": "MCP vs REST API",
+  "title": "MCP vs REST API: Complete Guide to AI Integration and MCP Gateways"
+ },
+ {
   "date": "2026-12-20",
   "description": "What agentic AI is and how businesses can use it: AI agents vs chatbots, healthcare and ServiceNow use cases, security risks, costs, ROI and an 8-phase roadmap.",
   "file": "agentic-ai-for-business-2027.html",
