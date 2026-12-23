@@ -1,5 +1,40 @@
 [
  {
+  "date": "2026-12-23",
+  "description": "A six-step workflow for turning one blog post into a podcast, a short video and slides with AI, including voice consent and a review checklist.",
+  "file": "turn-one-blog-post-into-podcast-video-slides-ai.html",
+  "keyword": "turn blog post into podcast with AI",
+  "title": "Turn One Blog Post Into a Podcast, Video and Slides (Partner Guide)"
+ },
+ {
+  "date": "2026-12-23",
+  "description": "A five-step check for suspicious photos and videos: source, metadata, Content Credentials, watermarks and context, and what a clean scan can't prove.",
+  "file": "check-photo-video-ai-made-five-steps.html",
+  "keyword": "how to check if a photo is AI generated",
+  "title": "Is This Photo or Video AI-Made? A 5-Step Check (Partner Guide)"
+ },
+ {
+  "date": "2026-12-23",
+  "description": "A fair five-step test for choosing an AI image model: one brief, matched settings, a scoring table, saved recipes and checks before you publish.",
+  "file": "compare-ai-image-models-small-business-test.html",
+  "keyword": "compare AI image models",
+  "title": "How to Compare AI Image Models: A Fair 5-Step Test (Partner Guide)"
+ },
+ {
+  "date": "2026-12-23",
+  "description": "Six steps for using an AI assistant to prepare for a hard client meeting: gather facts, be questioned, find blind spots, set limits and practice.",
+  "file": "prepare-difficult-client-meeting-ai-assistant.html",
+  "keyword": "prepare for client meeting with AI",
+  "title": "Prepare for a Difficult Client Meeting With AI (Partner Guide)"
+ },
+ {
+  "date": "2026-12-23",
+  "description": "Where AI workflows break, which simple browser tools fix the gaps, how to test whether files stay on your device, and a one-afternoon audit.",
+  "file": "simple-browser-tools-ai-workflows.html",
+  "keyword": "browser tools for AI workflows",
+  "title": "AI Workflows Still Need Simple Tools: What to Keep Ready (Partner Guide)"
+ },
+ {
   "date": "2026-12-22",
   "description": "A worked test for finance teams: check whether a USDC bridge quote covers an invoice by using the minimum output, not the headline estimate.",
   "file": "usdc-bridge-quote-invoice-check-claude.html",
