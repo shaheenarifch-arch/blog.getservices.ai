@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-28",
+  "description": "Turn one approved event card into a poster, three slides and an audio invitation, then keep all three correct when the date or time changes.",
+  "file": "one-event-brief-poster-slides-audio-invitation.html",
+  "keyword": "poster slides audio invitation",
+  "title": "One Brief: Poster, Slides, Audio Invite (Partner Guide)"
+ },
+ {
+  "date": "2026-12-28",
   "description": "An AI narration can repeat every number on your page and still promise the wrong thing. Use six customer questions to catch errors before you publish.",
   "file": "ai-voiceover-check-six-customer-questions.html",
   "keyword": "check AI voiceover",
