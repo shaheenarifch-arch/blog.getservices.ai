@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-29",
+  "description": "Turn one approved event card into a poster, slides and an audio invitation that agree with each other, and keep all three correct when the time changes.",
+  "file": "workshop-brief-to-poster-slides-audio-invitation.html",
+  "keyword": "workshop poster slides audio invitation",
+  "title": "One Workshop Brief: Poster, Slides and Audio (Partner Guide)"
+ },
+ {
+  "date": "2026-12-29",
   "description": "A second PDF arrives with the same PO number and a new quantity. Build an n8n check that spots the change and asks a person before your ERP is updated.",
   "file": "n8n-changed-purchase-order-check-before-erp.html",
   "keyword": "n8n purchase order automation",
