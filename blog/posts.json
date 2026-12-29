@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-29",
+  "description": "A second PDF arrives with the same PO number and a new quantity. Build an n8n check that spots the change and asks a person before your ERP is updated.",
+  "file": "n8n-changed-purchase-order-check-before-erp.html",
+  "keyword": "n8n purchase order automation",
+  "title": "Flag Changed Purchase Orders With n8n (Partner Guide)"
+ },
+ {
   "date": "2026-12-28",
   "description": "An AI narration can repeat every number on your page and still promise the wrong thing. Use six customer questions to catch errors before you publish.",
   "file": "ai-voiceover-check-six-customer-questions.html",
