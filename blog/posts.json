@@ -1,5 +1,33 @@
 [
   {
+    "date": "2027-01-01",
+    "description": "Route every website inquiry to the right salesperson with the right context. Build an n8n workflow where AI drafts, rules route and a person approves.",
+    "file": "automate-inbound-leads-n8n-human-approval.html",
+    "keyword": "automate inbound leads n8n",
+    "title": "Automate Inbound Leads With n8n + Approval (Partner Guide)"
+  },
+  {
+    "date": "2027-01-01",
+    "description": "Metered AI bills and audit questions grow together. See which tasks suit a private small language model, and run a 60-day pilot before you commit.",
+    "file": "private-small-language-models-ciso-cfo-guide.html",
+    "keyword": "private small language models",
+    "title": "Private Small Language Models: CISO & CFO Guide (Partner)"
+  },
+  {
+    "date": "2027-01-01",
+    "description": "Pricing a nine-pocket binder page by hand is slow. Use AI photo scanning for a first draft, then check variants, condition and value before you sell.",
+    "file": "price-trading-card-binder-ai-photo-scan.html",
+    "keyword": "price trading card binder",
+    "title": "Price a Trading Card Binder With AI Photos (Partner Guide)"
+  },
+  {
+    "date": "2027-01-01",
+    "description": "The heading is right, but the footer still sends guests to the old room. Use this rehearsal to find every outdated detail before you announce a change.",
+    "file": "ai-event-page-venue-change-check.html",
+    "keyword": "AI event page venue change",
+    "title": "Catch Old Venue Details on an AI Event Page (Partner Guide)"
+  },
+  {
     "date": "2026-12-29",
     "description": "Turn one approved event card into a poster, slides and an audio invitation that agree with each other, and keep all three correct when the time changes.",
     "file": "workshop-brief-to-poster-slides-audio-invitation.html",
